@@ -10,11 +10,11 @@
 		<nombreobra>On the Way Home After Defeating the Demon King</nombreobra>
 		<nombreobra>Maō o Taoshita Ato no Kaerimichi de</nombreobra>
 		<nombreobra>魔王を斃した後の帰り道で</nombreobra>
-		<nombreobra></nombreobra>
-		<nombreobra></nombreobra>
-		<nombreobra></nombreobra>
+		<nombreobra />
+		<nombreobra />
+		<nombreobra />
 		<autor>Ichiro Sakaki</autor>
-		<sinopsis><![CDATA[El héroe profetizado, Yuma, y su grupo finalmente han logrado derrotar al Rey Demonio, por lo que llega el momento de emprender la última etapa de su travesía: el camino de regreso a casa. Sin embargo, Yuma pronto se da cuenta de que, a pesar de haber arriesgado sus vidas juntos contra un enemigo común, él y sus compañeros son prácticamente unos completos desconocidos entre sí. El viaje de vuelta a la capital se convierte entonces en la oportunidad para escuchar las historias de vida de cada miembro del grupo, y algunas de las verdades que descubrirá lo dejarán profundamente impactado.]]></sinopsis>
+		<sinopsis>El héroe profetizado, Yuma, y su grupo finalmente han logrado derrotar al Rey Demonio, por lo que llega el momento de emprender la última etapa de su travesía: el camino de regreso a casa. Sin embargo, Yuma pronto se da cuenta de que, a pesar de haber arriesgado sus vidas juntos contra un enemigo común, él y sus compañeros son prácticamente unos completos desconocidos entre sí. El viaje de vuelta a la capital se convierte entonces en la oportunidad para escuchar las historias de vida de cada miembro del grupo, y algunas de las verdades que descubrirá lo dejarán profundamente impactado.</sinopsis>
 		<meta>Tras derrotar al Rey Demonio, el héroe Yuma emprende el regreso a casa junto a sus compañeros y descubre verdades ocultas sobre ellos.</meta>
 		<valoracion>7.2</valoracion>
 		<tipoobra>Novela Ligera</tipoobra>
@@ -25,15 +25,15 @@
 		<ubicacion>Novela Japonesa</ubicacion>
 		<estado>Activo</estado>
 		<traductor>Gran Maestro</traductor>
-		<adulto></adulto>
+		<adulto />
 		<aprobadaAutor>no</aprobadaAutor>
 		<observaciones>Ilustraciones: Shiba</observaciones>
-		<discord></discord>
-		<patreon></patreon>
-		<bannerOpcional></bannerOpcional>
-		<wiki></wiki>
+		<discord />
+		<patreon />
+		<bannerOpcional />
+		<wiki />
 		<twitter>http://ugougonet.blog32.fc2.com/</twitter>
-		<pendejos></pendejos>
+		<pendejos />
 	</obra>	
 
 	<obra>	
@@ -147,7 +147,7 @@
 		<imagen>IBecameMarriedMan/IBecameMarriedMan03.webp</imagen>
 		<fechaCreacion>06/10/2026</fechaCreacion>
 		<ubicacion>Novela Coreana</ubicacion>
-		<estado>Activo</estado>
+		<estado>Finalizado</estado>
 		<traductor>Leo</traductor>
 		<adulto />
 		<aprobadaAutor>no</aprobadaAutor>
@@ -2069,7 +2069,7 @@ He tardado diez años en escribir este libro.
 		<traductor>Leo</traductor>
 		<adulto />
 		<aprobadaAutor>no</aprobadaAutor>
-		<observaciones></observaciones>
+		<observaciones />
 		<discord>https://discord.gg/4FETZAf</discord>
 		<bannerOpcional />
 		<wiki />
@@ -2097,7 +2097,7 @@ He tardado diez años en escribir este libro.
 		<adulto />
 		<aprobadaAutor>no</aprobadaAutor>
 		<observaciones />
-		<discord></discord>
+		<discord />
 		<bannerOpcional />
 		<instagram>https://www.instagram.com/webnovel_mlb/</instagram>
 		<wiki>https://dual-cultivation-novel.fandom.com/wiki/Path_to_Dual_Cultivation_(Prequel)</wiki>
