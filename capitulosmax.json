@@ -49,5 +49,6 @@
         "YoMateJugadorAcademia"             : { "Estado": 1, "CapituloMax ": "0"      },
         "IAmTheFatedVillain"                : { "Estado": 1, "CapituloMax ": "0"      },
         "ZombieClaseSApocalipsis"           : { "Estado": 1, "CapituloMax ": "0"      },
-        "Suzume"                            : { "Estado": 0, "CapituloMax ": "7.0"    }
+        "Suzume"                            : { "Estado": 0, "CapituloMax ": "7.0"    },
+        "WayHomeAfterDefeatingDemonKing"    : { "Estado": 1, "CapituloMax ": "6"      }
 }

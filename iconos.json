@@ -50,6 +50,7 @@
   "YoMateJugadorAcademia":          {  "icono": "🔪", "descripcion": "Yo Mate al Jugador de la Academia"                                        },
   "WifePleaseBeObedient":           {  "icono": "🦋", "descripcion": "Por favor comportate esposa mia"                                          },
   "ZombieClaseSApocalipsis":        {  "icono": "🧟‍♂️", "descripcion": "Zombi de Clase S en un Apocalipsis"                                       },
+  "WayHomeAfterDefeatingDemonKing": {  "icono": "🏰", "descripcion": "Vuelta A Casa Tras Derrotar Al Rey Demonio"                               },
   "Inicio":                         {  "icono": "✨", "descripcion": "JabraRexScan"                                                             },
   "Default":                        {  "icono": "✨", "descripcion": ""                                                                         }
 }
