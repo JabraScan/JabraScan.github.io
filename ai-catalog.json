@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-11-21T11:10:40.814222Z",
-  "total_obras": 52,
+  "updated_at": "2026-11-29T17:50:53.240075Z",
+  "total_obras": 53,
   "obras": [
+    {
+      "clave": "WayHomeAfterDefeatingDemonKing",
+      "nombres": [
+        "Vuelta A Casa Tras Derrotar Al Rey Demonio",
+        "De Regreso Tras Derrotar Al Rey Demonio",
+        "De Camino A Casa Tras Derrotar Al Rey Demonio",
+        "On the Way Home After Defeating the Demon King",
+        "Maō o Taoshita Ato no Kaerimichi de",
+        "魔王を斃した後の帰り道で"
+      ],
+      "autor": "Ichiro Sakaki",
+      "sinopsis": "El héroe profetizado, Yuma, y su grupo finalmente han logrado derrotar al Rey Demonio, por lo que llega el momento de emprender la última etapa de su travesía: el camino de regreso a casa. Sin embargo, Yuma pronto se da cuenta de que, a pesar de haber arriesgado sus vidas juntos contra un enemigo común, él y sus compañeros son prácticamente unos completos desconocidos entre sí. El viaje de vuelta a la capital se convierte entonces en la oportunidad para escuchar las historias de vida de cada miembro del grupo, y algunas de las verdades que descubrirá lo dejarán profundamente impactado.",
+      "url_seo": "https://jabrascan.net/books/WayHomeAfterDefeatingDemonKing.html",
+      "url_spa": "https://jabrascan.net/#WayHomeAfterDefeatingDemonKing"
+    },
     {
       "clave": "TBATE",
       "nombres": [
@@ -182,8 +197,8 @@
         "The Academy Extra's Survival Guide",
         "Oh! I Can Buy It in the Academy! / The Academy Extra's Survival Guide"
       ],
-      "autor": "Plutoe (플루토)",
-      "sinopsis": "Un estudiante universitario normal posee el cuerpo de Ed Rothloristor, un villano extra de baja categoría en un juego de la compañía Sylvania Academy. Para sobrevivir en esta academia de élite llena de peligros, magia y personajes principales hostiles, debe utilizar su conocimiento del juego, su ingenio y habilidades de supervivencia para cambiar su destino trágico.",
+      "autor": "Korita (고리타)",
+      "sinopsis": "Un estudiante universitario normal posee el cuerpo de Ed Rothtaylor, un villano extra de baja categoría en un juego de la compañía Sylvania Academy. Para sobrevivir en esta academia de élite llena de peligros, magia y personajes principales hostiles, debe utilizar su conocimiento del juego, su ingenio y habilidades de supervivencia para cambiar su destino trágico.",
       "url_seo": "https://jabrascan.net/books/TEASG.html",
       "url_spa": "https://jabrascan.net/#TEASG"
     },

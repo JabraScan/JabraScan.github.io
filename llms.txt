@@ -1,9 +1,10 @@
 # JabraScan - Catálogo de Novelas
 
-Actualizado: 2026-11-21
-Total de obras disponibles: 52
+Actualizado: 2026-11-29
+Total de obras disponibles: 53
 
 ## Enlaces y Obras
+- [Vuelta A Casa Tras Derrotar Al Rey Demonio](https://jabrascan.net/books/WayHomeAfterDefeatingDemonKing.html) (SPA: https://jabrascan.net/#WayHomeAfterDefeatingDemonKing) - Autor: Ichiro Sakaki
 - [El Principio Después Del Fin](https://jabrascan.net/books/TBATE.html) (SPA: https://jabrascan.net/#TBATE) - Autor: TurtleMe (Brandon Lee)
 - [test](https://jabrascan.net/books/Test.html) (SPA: https://jabrascan.net/#Test) - Autor: Yo
 - [Cómo me convertí en un hombre casado en otro mundo](https://jabrascan.net/books/IBecameMarriedMan.html) (SPA: https://jabrascan.net/#IBecameMarriedMan) - Autor: Berhera (베르헤라)
@@ -15,7 +16,7 @@ Total de obras disponibles: 52
 - [Demasiados Héroes para el Rey Demonio](https://jabrascan.net/books/TheDemonKingOverrun.html) (SPA: https://jabrascan.net/#TheDemonKingOverrun) - Autor: Mirip (미립)
 - [The Hero of Heaven-Slaying Sword](https://jabrascan.net/books/TheHeroofHeavenSlayingSword.html) (SPA: https://jabrascan.net/#TheHeroofHeavenSlayingSword) - Autor: Papapa
 - [Yo Soy El Villano Predestinado](https://jabrascan.net/books/IAmTheFatedVillain.html) (SPA: https://jabrascan.net/#IAmTheFatedVillain) - Autor: Lian Xi You Yu (恋悉语)
-- [Guía de Supervivencia del Extra de la Academia](https://jabrascan.net/books/TEASG.html) (SPA: https://jabrascan.net/#TEASG) - Autor: Plutoe (플루토)
+- [Guía de Supervivencia del Extra de la Academia](https://jabrascan.net/books/TEASG.html) (SPA: https://jabrascan.net/#TEASG) - Autor: Korita (고리타)
 - [Arifureta: De ordinario al más fuerte del mundo](https://jabrascan.net/books/Arifureta.html) (SPA: https://jabrascan.net/#Arifureta) - Autor: Ryo Shirakome
 - [Cultivo Dual: Reuniendo Esposas de Rango SSS en el Mundo del Cultivo](https://jabrascan.net/books/CDREdRSSelMdC.html) (SPA: https://jabrascan.net/#CDREdRSSelMdC) - Autor: Idiocrat
 - [Lycoris Recoil: Días Ordinarios](https://jabrascan.net/books/LycorisRecoilOrdinaryDays.html) (SPA: https://jabrascan.net/#LycorisRecoilOrdinaryDays) - Autor: Asaura (アサウラ)
