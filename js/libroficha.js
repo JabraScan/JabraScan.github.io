@@ -119,3 +119,4 @@ const jsonld=`<!-- Datos estructurados ld+json -->
                   <script type="application/ld+json">
                     ${JSON.stringify(schema, null, 2)}
                   </script>`;return jsonld;}
+if(!window.__gtmCapituloClickBound){window.__gtmCapituloClickBound=true;window.dataLayer=window.dataLayer||[];document.addEventListener("click",(event)=>{const capLink=event.target.closest(".chapter-list a[data-pdf-capitulo], a.pdf-link[data-pdf-capitulo]");if(!capLink)return;const obraId=capLink.getAttribute("data-pdf-obra")||"";const capituloNum=capLink.getAttribute("data-pdf-capitulo")||"";const tituloObra=document.querySelector(".ficha-obra-nombre")?.textContent?.trim()||obraId;window.dataLayer.push({event:"abrir_capitulo",obra_id:obraId,obra_titulo:tituloObra,capitulo:capituloNum,});});}
