@@ -1,21 +1,42 @@
 {
-  "updated_at": "2026-11-29T17:50:53.240075Z",
-  "total_obras": 53,
+  "updated_at": "2026-12-15T23:59:04.744009Z",
+  "total_obras": 55,
   "obras": [
     {
-      "clave": "WayHomeAfterDefeatingDemonKing",
+      "clave": "EmperadorMagico",
       "nombres": [
-        "Vuelta A Casa Tras Derrotar Al Rey Demonio",
-        "De Regreso Tras Derrotar Al Rey Demonio",
-        "De Camino A Casa Tras Derrotar Al Rey Demonio",
-        "On the Way Home After Defeating the Demon King",
-        "Maō o Taoshita Ato no Kaerimichi de",
-        "魔王を斃した後の帰り道で"
+        "Emperador Mágico",
+        "El Mayordomo Emperador Demoníaco",
+        "The Steward Demonic Emperor",
+        "Magic Emperor Housekeeper",
+        "魔皇大管家",
+        "Mo Huang Da Guan Jia",
+        "The Devil Butler",
+        "Best Devil Housekeeper",
+        "Demonic Emperor",
+        "Demon Emperor",
+        "Magic Emperor",
+        "Magic Housekeeper"
       ],
-      "autor": "Ichiro Sakaki",
-      "sinopsis": "El héroe profetizado, Yuma, y su grupo finalmente han logrado derrotar al Rey Demonio, por lo que llega el momento de emprender la última etapa de su travesía: el camino de regreso a casa. Sin embargo, Yuma pronto se da cuenta de que, a pesar de haber arriesgado sus vidas juntos contra un enemigo común, él y sus compañeros son prácticamente unos completos desconocidos entre sí. El viaje de vuelta a la capital se convierte entonces en la oportunidad para escuchar las historias de vida de cada miembro del grupo, y algunas de las verdades que descubrirá lo dejarán profundamente impactado.",
-      "url_seo": "https://jabrascan.net/books/WayHomeAfterDefeatingDemonKing.html",
-      "url_spa": "https://jabrascan.net/#WayHomeAfterDefeatingDemonKing"
+      "autor": "Night Owl (夜枭)",
+      "sinopsis": "El Emperador Demoníaco de los Nueve Reinos, Zhuo Yifan, poseía el legendario Libro de los Nueve Secretos, el tesoro supremo que todos los expertos anhelaban. Sin embargo, fue asesinado a traición por las personas en las que más confiaba, sus propios discípulos, por culpa de ese libro.\n\t\t\tAunque su alma no pereció, encontró la oportunidad de entrar en el cuerpo de un joven mayordomo llamado Zhuo Fan. A partir de ese momento, un poderoso Emperador Demoníaco se convirtió en el mayordomo de la familia Luo, una familia que estaba al borde del colapso.\n\t\t\t¿Cómo podrá este mayordomo, con una personalidad despiadada, devolver a esta familia en decadencia a la cima del mundo? ¿Cómo logrará el camino que antes no pudo recorrer, superando los obstáculos que lo separan de convertirse de nuevo en el Emperador Demoníaco supremo?\n\t\t\t¡Todo comienza con el mayordomo!",
+      "url_seo": "https://jabrascan.net/books/EmperadorMagico.html",
+      "url_spa": "https://jabrascan.net/#EmperadorMagico"
+    },
+    {
+      "clave": "TrainingLewdMurim",
+      "nombres": [
+        "Cultivando En Una Novela Erótica Vergonzosa",
+        "Entrenando La Espada En Un Murim Obsceno",
+        "Training the Sword in a Lewd Murim",
+        "Cultivating in a Cringey Erotic Novel",
+        "떡협지에서 검을 수련함",
+        "Tteokhyeopjieseo Geomeul Suryeonham"
+      ],
+      "autor": "Oramae (오라매)",
+      "sinopsis": "«He sido reencarnado como un extra cualquiera en una novela genérica de artes marciales.\n\t\t\t\"\"... Necesito hacerme más fuerte primero si quiero lograr algo\"\".\n\t\t\tRechazo el destino de fanfarronear como antes y acabar siendo derrotado por el protagonista. En silencio, empuñé mi espada.»",
+      "url_seo": "https://jabrascan.net/books/TrainingLewdMurim.html",
+      "url_spa": "https://jabrascan.net/#TrainingLewdMurim"
     },
     {
       "clave": "TBATE",
@@ -592,10 +613,12 @@
       "nombres": [
         "El Único Hombre En La Unidad Militar",
         "부대에 남군이 나 혼자",
+        "부대에 남군이 나 혼자면 생기는 일",
         "I'm the Only Man on the Military Base",
-        "I Am the Only Male Soldier in the Unit"
+        "I Am the Only Male Soldier in the Unit",
+        "¿Qué sucede cuando soy el único soldado varón en la unidad?"
       ],
-      "autor": "TwoJ",
+      "autor": "Sagaksagak31 (사각사각31)",
       "sinopsis": "«¿Te enviaré a una unidad femenina?»\n\t\t\tJaejoon se ve obligado a unirse a un programa de prueba de unidades mixtas en el que es el único hombre en una unidad compuesta únicamente por mujeres.\n\t\t\t¿Podrá completar su servicio militar en este ambiente lleno de tentaciones y desafíos?\n\t  \n\t\t\tUna mezcla de humor, drama y situaciones complicadas que surgen cuando un hombre se encuentra en medio de un entorno inesperado y dinámico.",
       "url_seo": "https://jabrascan.net/books/UnicoHombreUnidadMilitar.html",
       "url_spa": "https://jabrascan.net/#UnicoHombreUnidadMilitar"
@@ -750,6 +773,21 @@
       "sinopsis": "Fate Graphite es uno de los marginados y está maldito con la habilidad «Gula», que lo deja hambriento sin saciarse nunca, hasta que un día mata a un ladrón moribundo y devora su fuerza y su alma. Al despertar el verdadero hambre de su habilidad y aprender a controlarla, podrá convertirse por fin en dueño de su propio destino.",
       "url_seo": "https://jabrascan.net/books/BerserkOfGluttony.html",
       "url_spa": "https://jabrascan.net/#BerserkOfGluttony"
+    },
+    {
+      "clave": "WayHomeAfterDefeatingDemonKing",
+      "nombres": [
+        "Vuelta A Casa Tras Derrotar Al Rey Demonio",
+        "De Regreso Tras Derrotar Al Rey Demonio",
+        "De Camino A Casa Tras Derrotar Al Rey Demonio",
+        "On the Way Home After Defeating the Demon King",
+        "Maō o Taoshita Ato no Kaerimichi de",
+        "魔王を斃した後の帰り道で"
+      ],
+      "autor": "Ichiro Sakaki",
+      "sinopsis": "El héroe profetizado, Yuma, y su grupo finalmente han logrado derrotar al Rey Demonio, por lo que llega el momento de emprender la última etapa de su travesía: el camino de regreso a casa. Sin embargo, Yuma pronto se da cuenta de que, a pesar de haber arriesgado sus vidas juntos contra un enemigo común, él y sus compañeros son prácticamente unos completos desconocidos entre sí. El viaje de vuelta a la capital se convierte entonces en la oportunidad para escuchar las historias de vida de cada miembro del grupo, y algunas de las verdades que descubrirá lo dejarán profundamente impactado.",
+      "url_seo": "https://jabrascan.net/books/WayHomeAfterDefeatingDemonKing.html",
+      "url_spa": "https://jabrascan.net/#WayHomeAfterDefeatingDemonKing"
     }
   ]
 }

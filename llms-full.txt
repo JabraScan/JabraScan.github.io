@@ -1,16 +1,29 @@
 # JabraScan - Catálogo Completo y Detallado
 
-Actualizado: 2026-11-29
-Total de obras: 53
+Actualizado: 2026-12-15
+Total de obras: 55
 
 ## Listado Detallado de Obras
-### Vuelta A Casa Tras Derrotar Al Rey Demonio
-- **Clave**: WayHomeAfterDefeatingDemonKing
-- **Nombres alternativos**: De Regreso Tras Derrotar Al Rey Demonio, De Camino A Casa Tras Derrotar Al Rey Demonio, On the Way Home After Defeating the Demon King, Maō o Taoshita Ato no Kaerimichi de, 魔王を斃した後の帰り道で
-- **Autor**: Ichiro Sakaki
-- **URL SEO**: https://jabrascan.net/books/WayHomeAfterDefeatingDemonKing.html
-- **URL SPA**: https://jabrascan.net/#WayHomeAfterDefeatingDemonKing
-- **Sinopsis**: El héroe profetizado, Yuma, y su grupo finalmente han logrado derrotar al Rey Demonio, por lo que llega el momento de emprender la última etapa de su travesía: el camino de regreso a casa. Sin embargo, Yuma pronto se da cuenta de que, a pesar de haber arriesgado sus vidas juntos contra un enemigo común, él y sus compañeros son prácticamente unos completos desconocidos entre sí. El viaje de vuelta a la capital se convierte entonces en la oportunidad para escuchar las historias de vida de cada miembro del grupo, y algunas de las verdades que descubrirá lo dejarán profundamente impactado.
+### Emperador Mágico
+- **Clave**: EmperadorMagico
+- **Nombres alternativos**: El Mayordomo Emperador Demoníaco, The Steward Demonic Emperor, Magic Emperor Housekeeper, 魔皇大管家, Mo Huang Da Guan Jia, The Devil Butler, Best Devil Housekeeper, Demonic Emperor, Demon Emperor, Magic Emperor, Magic Housekeeper
+- **Autor**: Night Owl (夜枭)
+- **URL SEO**: https://jabrascan.net/books/EmperadorMagico.html
+- **URL SPA**: https://jabrascan.net/#EmperadorMagico
+- **Sinopsis**: El Emperador Demoníaco de los Nueve Reinos, Zhuo Yifan, poseía el legendario Libro de los Nueve Secretos, el tesoro supremo que todos los expertos anhelaban. Sin embargo, fue asesinado a traición por las personas en las que más confiaba, sus propios discípulos, por culpa de ese libro.
+			Aunque su alma no pereció, encontró la oportunidad de entrar en el cuerpo de un joven mayordomo llamado Zhuo Fan. A partir de ese momento, un poderoso Emperador Demoníaco se convirtió en el mayordomo de la familia Luo, una familia que estaba al borde del colapso.
+			¿Cómo podrá este mayordomo, con una personalidad despiadada, devolver a esta familia en decadencia a la cima del mundo? ¿Cómo logrará el camino que antes no pudo recorrer, superando los obstáculos que lo separan de convertirse de nuevo en el Emperador Demoníaco supremo?
+			¡Todo comienza con el mayordomo!
+
+### Cultivando En Una Novela Erótica Vergonzosa
+- **Clave**: TrainingLewdMurim
+- **Nombres alternativos**: Entrenando La Espada En Un Murim Obsceno, Training the Sword in a Lewd Murim, Cultivating in a Cringey Erotic Novel, 떡협지에서 검을 수련함, Tteokhyeopjieseo Geomeul Suryeonham
+- **Autor**: Oramae (오라매)
+- **URL SEO**: https://jabrascan.net/books/TrainingLewdMurim.html
+- **URL SPA**: https://jabrascan.net/#TrainingLewdMurim
+- **Sinopsis**: «He sido reencarnado como un extra cualquiera en una novela genérica de artes marciales.
+			""... Necesito hacerme más fuerte primero si quiero lograr algo"".
+			Rechazo el destino de fanfarronear como antes y acabar siendo derrotado por el protagonista. En silencio, empuñé mi espada.»
 
 ### El Principio Después Del Fin
 - **Clave**: TBATE
@@ -396,8 +409,8 @@ He tardado diez años en escribir este libro.
 
 ### El Único Hombre En La Unidad Militar
 - **Clave**: UnicoHombreUnidadMilitar
-- **Nombres alternativos**: 부대에 남군이 나 혼자, I'm the Only Man on the Military Base, I Am the Only Male Soldier in the Unit
-- **Autor**: TwoJ
+- **Nombres alternativos**: 부대에 남군이 나 혼자, 부대에 남군이 나 혼자면 생기는 일, I'm the Only Man on the Military Base, I Am the Only Male Soldier in the Unit, ¿Qué sucede cuando soy el único soldado varón en la unidad?
+- **Autor**: Sagaksagak31 (사각사각31)
 - **URL SEO**: https://jabrascan.net/books/UnicoHombreUnidadMilitar.html
 - **URL SPA**: https://jabrascan.net/#UnicoHombreUnidadMilitar
 - **Sinopsis**: «¿Te enviaré a una unidad femenina?»
@@ -521,3 +534,11 @@ He tardado diez años en escribir este libro.
 - **URL SEO**: https://jabrascan.net/books/BerserkOfGluttony.html
 - **URL SPA**: https://jabrascan.net/#BerserkOfGluttony
 - **Sinopsis**: Fate Graphite es uno de los marginados y está maldito con la habilidad «Gula», que lo deja hambriento sin saciarse nunca, hasta que un día mata a un ladrón moribundo y devora su fuerza y su alma. Al despertar el verdadero hambre de su habilidad y aprender a controlarla, podrá convertirse por fin en dueño de su propio destino.
+
+### Vuelta A Casa Tras Derrotar Al Rey Demonio
+- **Clave**: WayHomeAfterDefeatingDemonKing
+- **Nombres alternativos**: De Regreso Tras Derrotar Al Rey Demonio, De Camino A Casa Tras Derrotar Al Rey Demonio, On the Way Home After Defeating the Demon King, Maō o Taoshita Ato no Kaerimichi de, 魔王を斃した後の帰り道で
+- **Autor**: Ichiro Sakaki
+- **URL SEO**: https://jabrascan.net/books/WayHomeAfterDefeatingDemonKing.html
+- **URL SPA**: https://jabrascan.net/#WayHomeAfterDefeatingDemonKing
+- **Sinopsis**: El héroe profetizado, Yuma, y su grupo finalmente han logrado derrotar al Rey Demonio, por lo que llega el momento de emprender la última etapa de su travesía: el camino de regreso a casa. Sin embargo, Yuma pronto se da cuenta de que, a pesar de haber arriesgado sus vidas juntos contra un enemigo común, él y sus compañeros son prácticamente unos completos desconocidos entre sí. El viaje de vuelta a la capital se convierte entonces en la oportunidad para escuchar las historias de vida de cada miembro del grupo, y algunas de las verdades que descubrirá lo dejarán profundamente impactado.

@@ -1,10 +1,11 @@
 # JabraScan - Catálogo de Novelas
 
-Actualizado: 2026-11-29
-Total de obras disponibles: 53
+Actualizado: 2026-12-15
+Total de obras disponibles: 55
 
 ## Enlaces y Obras
-- [Vuelta A Casa Tras Derrotar Al Rey Demonio](https://jabrascan.net/books/WayHomeAfterDefeatingDemonKing.html) (SPA: https://jabrascan.net/#WayHomeAfterDefeatingDemonKing) - Autor: Ichiro Sakaki
+- [Emperador Mágico](https://jabrascan.net/books/EmperadorMagico.html) (SPA: https://jabrascan.net/#EmperadorMagico) - Autor: Night Owl (夜枭)
+- [Cultivando En Una Novela Erótica Vergonzosa](https://jabrascan.net/books/TrainingLewdMurim.html) (SPA: https://jabrascan.net/#TrainingLewdMurim) - Autor: Oramae (오라매)
 - [El Principio Después Del Fin](https://jabrascan.net/books/TBATE.html) (SPA: https://jabrascan.net/#TBATE) - Autor: TurtleMe (Brandon Lee)
 - [test](https://jabrascan.net/books/Test.html) (SPA: https://jabrascan.net/#Test) - Autor: Yo
 - [Cómo me convertí en un hombre casado en otro mundo](https://jabrascan.net/books/IBecameMarriedMan.html) (SPA: https://jabrascan.net/#IBecameMarriedMan) - Autor: Berhera (베르헤라)
@@ -45,7 +46,7 @@ Total de obras disponibles: 53
 - [¡Sistema Supremo del Marido! y Esposas](https://jabrascan.net/books/SupremeHusbandWifeSystem.html) (SPA: https://jabrascan.net/#SupremeHusbandWifeSystem) - Autor: Ongoing_Expert
 - [Suzume no Tojimari](https://jabrascan.net/books/Suzume.html) (SPA: https://jabrascan.net/#Suzume) - Autor: Makoto Shinkai (新海 誠)
 - [The Eminence in Shadow](https://jabrascan.net/books/TheEminenceInShadow.html) (SPA: https://jabrascan.net/#TheEminenceInShadow) - Autor: 逢沢大介, 坂野杏梨
-- [El Único Hombre En La Unidad Militar](https://jabrascan.net/books/UnicoHombreUnidadMilitar.html) (SPA: https://jabrascan.net/#UnicoHombreUnidadMilitar) - Autor: TwoJ
+- [El Único Hombre En La Unidad Militar](https://jabrascan.net/books/UnicoHombreUnidadMilitar.html) (SPA: https://jabrascan.net/#UnicoHombreUnidadMilitar) - Autor: Sagaksagak31 (사각사각31)
 - [Yo Mate al Jugador de la Academia](https://jabrascan.net/books/YoMateJugadorAcademia.html) (SPA: https://jabrascan.net/#YoMateJugadorAcademia) - Autor: 사람살려
 - [Zombi de Clase S en un Apocalipsis](https://jabrascan.net/books/ZombieClaseSApocalipsis.html) (SPA: https://jabrascan.net/#ZombieClaseSApocalipsis) - Autor: Gaetol[개톨]
 - [Mis Esposas son Hermosos Demonios](https://jabrascan.net/books/MyWivesAreBeautifulDemons.html) (SPA: https://jabrascan.net/#MyWivesAreBeautifulDemons) - Autor: Gaetol[개톨]
@@ -57,3 +58,4 @@ Total de obras disponibles: 53
 - [¡Cállate, dragón malvado! No quiero tener mas hijos contigo.](https://jabrascan.net/books/CDMNQTMHC.html) (SPA: https://jabrascan.net/#CDMNQTMHC) - Autor: 奶昔尾尾酱
 - [Cultivation Online](https://jabrascan.net/books/CultivationOnline.html) (SPA: https://jabrascan.net/#CultivationOnline) - Autor: MyLittleBrother
 - [Berserk de la Gula](https://jabrascan.net/books/BerserkOfGluttony.html) (SPA: https://jabrascan.net/#BerserkOfGluttony) - Autor: Ichika Isshiki
+- [Vuelta A Casa Tras Derrotar Al Rey Demonio](https://jabrascan.net/books/WayHomeAfterDefeatingDemonKing.html) (SPA: https://jabrascan.net/#WayHomeAfterDefeatingDemonKing) - Autor: Ichiro Sakaki
