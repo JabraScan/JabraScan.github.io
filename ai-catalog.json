@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-15T23:59:04.744009Z",
-  "total_obras": 55,
+  "updated_at": "2026-12-17T21:46:30.964355Z",
+  "total_obras": 57,
   "obras": [
+    {
+      "clave": "ConvirtiendomeEnProbabilidadMoriarty",
+      "nombres": [
+        "Me Convertí En La Probabilidad Del Profesor Moriarty",
+        "Becoming Professor Moriarty's Probability",
+        "I Become Professor Moriarty's Probability",
+        "모리어티 교수의 개연성이 되었다",
+        "Morieoti Gyosu-ui Gae-yeonseong-i Doeeotda",
+        "Convirtiéndome En La Probabilidad Del Profesor Moriarty",
+        "Me Convertí En La Verosimilitud Del Profesor Moriarty",
+        "Professor Moriarty's Probability"
+      ],
+      "autor": "Kim Mamo (김마모)",
+      "sinopsis": "Critiqué con toda mi alma el juego de misterio de chicas guapas basado en Sherlock Holmes que estaban desarrollando en mi empresa.\n\t\t\t- Creador de villanos: Cumplir la condición para que aparezca el profesor Moriarty.\n\t\t\t- Relación de amor-odio: Convertirse en «ese hombre» para Holmes.\n\t\t\t- La dama de Londres: Completar 1 matrimonio falso con Watson.\n\t\t\t- ¡Alto ahí!: Recibir una confesión de la inspectora Lestrade.\n\t\t\t- El tesoro del ladrón fantasma: Ser secuestrado por el ladrón fantasma Lupin.\n\n\t\t\tY entonces me convertí en la probabilidad misma de este mundo retorcido.\n\t\t\t- Buena suerte, joven Isaac Adler. Estoy jodido.",
+      "url_seo": "https://jabrascan.net/books/ConvirtiendomeEnProbabilidadMoriarty.html",
+      "url_spa": "https://jabrascan.net/#ConvirtiendomeEnProbabilidadMoriarty"
+    },
+    {
+      "clave": "IBecameAFramedVillain",
+      "nombres": [
+        "Me Convertí En Un Villano Inculpado",
+        "Me Convertí En Un Villano Incriminado Por Un Crimen",
+        "Me convertí En Un Villano Acusado Falsamente",
+        "I Became A Framed Villain",
+        "I Became a Villain Framed for a Crime (Novelpia Global)",
+        "누명을 쓴 빌런이 되었다",
+        "Numyeongeul Sseun Billeoni Doeeotda",
+        "I Became a Villain Who Was Falsely Accused"
+      ],
+      "autor": "Kim Mamo (김마모)",
+      "sinopsis": "Me inculparon por el asesinato del héroe n.º 1.\n\t\t\tQuienes me salvaron justo antes de ser ejecutado fueron «Manos Dominantes», un grupo de villanos.\n\t\t\tYo, que me convertí así en un verdadero villano, intenté vivir únicamente por venganza… Pero…\n\t\t\tDe repente, algo extraño empezó a suceder…",
+      "url_seo": "https://jabrascan.net/books/IBecameAFramedVillain.html",
+      "url_spa": "https://jabrascan.net/#IBecameAFramedVillain"
+    },
     {
       "clave": "EmperadorMagico",
       "nombres": [
