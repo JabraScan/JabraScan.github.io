@@ -47,18 +47,6 @@
       }
     ]
   },
-  "IBecameAFramedVillain": {
-    "faq": [
-      {
-        "pregunta": "¿Qué es Me Convertí En Un Villano Inculpado?",
-        "respuesta": "Me Convertí En Un Villano Inculpado es una novela web coreana de acción, fantasía, drama y harem escrita por Kim Mamo."
-      },
-      {
-        "pregunta": "¿Quién es el protagonista de Me Convertí En Un Villano Inculpado?",
-        "respuesta": "El protagonista es Kang Ha-neul, acusado falsamente de asesinar a la heroína n.º 1, Justia, y rescatado antes de su ejecución por la organización de villanos «Manos Dominantes»."
-      }
-    ]
-  },
   "IBecameMarriedMan": {
     "faq": [
       {
@@ -669,6 +657,38 @@
         "pregunta": "¿Quién es el protagonista de Vuelta A Casa Tras Derrotar Al Rey Demonio?",
         "respuesta": "El protagonista es Yuma, el héroe profetizado que, tras derrotar al Rey Demonio, emprende el viaje de regreso a casa junto a sus compañeros y descubre verdades ocultas sobre ellos."
       }
-    ]
+    ],
+   "IBecameAFramedVillain": {
+      "faq": [
+        {
+          "pregunta": "¿Qué es Me Convertí En Un Villano Inculpado?",
+          "respuesta": "Me Convertí En Un Villano Inculpado es una novela web coreana de acción, fantasía, drama y harem escrita por Kim Mamo."
+        },
+        {
+          "pregunta": "¿Quién es el protagonista de Me Convertí En Un Villano Inculpado?",
+          "respuesta": "El protagonista es Kang Ha-neul, acusado falsamente de asesinar a la heroína n.º 1, Justia, y rescatado antes de su ejecución por la organización de villanos «Manos Dominantes»."
+        },
+        {
+          "pregunta": "¿Comparte universo con otras novelas de Kim Mamo?",
+          "respuesta": "Sí, forma parte del universo compartido de Kim Mamo vinculado a obras como Las Heroínas Principales Están Tratando de Matarme (Secuela) y ¿Una Mente Maestra? No, Solo Soy El Yerno Que Vive En Casa."
+        }
+      ]
+    },
+   "ConvirtiendomeEnProbabilidadMoriarty": {
+      "faq": [
+        {
+          "pregunta": "¿Qué es Me Convertí En La Probabilidad Del Profesor Moriarty?",
+          "respuesta": "Me Convertí En La Probabilidad Del Profesor Moriarty es una novela web coreana de fantasía, misterio y harem escrita por Kim Mamo."
+        },
+        {
+          "pregunta": "¿Quién es el protagonista de Me Convertí En La Probabilidad Del Profesor Moriarty?",
+          "respuesta": "El protagonista es Rihan, un consultor de videojuegos que posee el cuerpo de Isaac Adler —la versión masculina de Irene Adler— en un mundo donde los personajes de Sherlock Holmes son mujeres."
+        },
+        {
+          "pregunta": "¿Comparte universo con otras novelas de Kim Mamo?",
+          "respuesta": "Sí, es una obra de Kim Mamo y comparte autoría y catálogo con títulos como Las Heroínas Principales Están Tratando de Matarme y Me Convertí En Un Villano Inculpado."
+        }
+      ]
+    }
   }
 }
