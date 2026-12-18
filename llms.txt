@@ -1,9 +1,10 @@
 # JabraScan - Catálogo de Novelas
 
-Actualizado: 2026-12-17
-Total de obras disponibles: 57
+Actualizado: 2026-12-18
+Total de obras disponibles: 58
 
 ## Enlaces y Obras
+- [Las Heroínas Principales Están Tratando De Matarme](https://jabrascan.net/books/TheMainHeroinesTryingToKillMe.html) (SPA: https://jabrascan.net/#TheMainHeroinesTryingToKillMe) - Autor: Kim Mamo (김마모)
 - [Me Convertí En La Probabilidad Del Profesor Moriarty](https://jabrascan.net/books/ConvirtiendomeEnProbabilidadMoriarty.html) (SPA: https://jabrascan.net/#ConvirtiendomeEnProbabilidadMoriarty) - Autor: Kim Mamo (김마모)
 - [Me Convertí En Un Villano Inculpado](https://jabrascan.net/books/IBecameAFramedVillain.html) (SPA: https://jabrascan.net/#IBecameAFramedVillain) - Autor: Kim Mamo (김마모)
 - [Emperador Mágico](https://jabrascan.net/books/EmperadorMagico.html) (SPA: https://jabrascan.net/#EmperadorMagico) - Autor: Night Owl (夜枭)

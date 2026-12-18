@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-17T21:46:30.964355Z",
-  "total_obras": 57,
+  "updated_at": "2026-12-18T22:33:15.399240Z",
+  "total_obras": 58,
   "obras": [
+    {
+      "clave": "TheMainHeroinesTryingToKillMe",
+      "nombres": [
+        "Las Heroínas Principales Están Tratando De Matarme",
+        "Las Heroínas Principales Quieren Matarme",
+        "Las Heroínas Están Intentando Matarme",
+        "Las Heroínas Principales Intentan Matarme",
+        "Las Héroes Principales Intentan Matarme",
+        "Soy Un Héroe, Pero Las Heroínas Principales Están Tratando De Matarme",
+        "Soy Un Héroe, Pero Las Heroínas Intentan Matarme",
+        "Las Protagonistas Principales Están Intentando Matarme",
+        "The Main Heroines are Trying to Kill Me",
+        "I'm a Hero, but the Heroines Are Trying to Kill Me",
+        "The Heroines Want Me Dead!",
+        "메인 히로인들이 나를 죽이려 한다",
+        "Mein Hiroindeuri Nareul Jugiryeo Handa",
+        "勇者ですが、ヒロインたちに命を狙われています",
+        "Yūsha Desu Ga, Hirointachi Ni Inochi O Nerawarete Imasu"
+      ],
+      "autor": "Kim Mamo (김마모)",
+      "sinopsis": "Para intentar salvar un mundo de fantasía oscura condenado, el protagonista destruye lo que queda, acaba con el Rey Demonio y regresa en el tiempo con un sistema ligado a su regresión. El giro es que las heroínas principales también despiertan los recuerdos de la línea temporal anterior y pasan a buscar su muerte.",
+      "url_seo": "https://jabrascan.net/books/TheMainHeroinesTryingToKillMe.html",
+      "url_spa": "https://jabrascan.net/#TheMainHeroinesTryingToKillMe"
+    },
     {
       "clave": "ConvirtiendomeEnProbabilidadMoriarty",
       "nombres": [

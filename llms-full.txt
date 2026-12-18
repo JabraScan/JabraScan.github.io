@@ -1,9 +1,17 @@
 # JabraScan - Catálogo Completo y Detallado
 
-Actualizado: 2026-12-17
-Total de obras: 57
+Actualizado: 2026-12-18
+Total de obras: 58
 
 ## Listado Detallado de Obras
+### Las Heroínas Principales Están Tratando De Matarme
+- **Clave**: TheMainHeroinesTryingToKillMe
+- **Nombres alternativos**: Las Heroínas Principales Quieren Matarme, Las Heroínas Están Intentando Matarme, Las Heroínas Principales Intentan Matarme, Las Héroes Principales Intentan Matarme, Soy Un Héroe, Pero Las Heroínas Principales Están Tratando De Matarme, Soy Un Héroe, Pero Las Heroínas Intentan Matarme, Las Protagonistas Principales Están Intentando Matarme, The Main Heroines are Trying to Kill Me, I'm a Hero, but the Heroines Are Trying to Kill Me, The Heroines Want Me Dead!, 메인 히로인들이 나를 죽이려 한다, Mein Hiroindeuri Nareul Jugiryeo Handa, 勇者ですが、ヒロインたちに命を狙われています, Yūsha Desu Ga, Hirointachi Ni Inochi O Nerawarete Imasu
+- **Autor**: Kim Mamo (김마모)
+- **URL SEO**: https://jabrascan.net/books/TheMainHeroinesTryingToKillMe.html
+- **URL SPA**: https://jabrascan.net/#TheMainHeroinesTryingToKillMe
+- **Sinopsis**: Para intentar salvar un mundo de fantasía oscura condenado, el protagonista destruye lo que queda, acaba con el Rey Demonio y regresa en el tiempo con un sistema ligado a su regresión. El giro es que las heroínas principales también despiertan los recuerdos de la línea temporal anterior y pasan a buscar su muerte.
+
 ### Me Convertí En La Probabilidad Del Profesor Moriarty
 - **Clave**: ConvirtiendomeEnProbabilidadMoriarty
 - **Nombres alternativos**: Becoming Professor Moriarty's Probability, I Become Professor Moriarty's Probability, 모리어티 교수의 개연성이 되었다, Morieoti Gyosu-ui Gae-yeonseong-i Doeeotda, Convirtiéndome En La Probabilidad Del Profesor Moriarty, Me Convertí En La Verosimilitud Del Profesor Moriarty, Professor Moriarty's Probability
