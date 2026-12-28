@@ -1,6 +1,6 @@
 # JabraScan - Catálogo Completo y Detallado
 
-Actualizado: 2026-12-18
+Actualizado: 2026-12-28
 Total de obras: 58
 
 ## Listado Detallado de Obras
@@ -255,7 +255,7 @@ Total de obras: 58
 ### Por favor, compórtate, esposa mía
 - **Clave**: WifePleaseBeObedient
 - **Nombres alternativos**: Esposa, por favor sé obediente, Esposa, por favor, quédate en paz., Lǎopó Qǐng'ān Fèn, Laopo Qing'an Fen, ¡Vợ ơi, xin hãy ngoan ngoãn nhé!, 嫁が駆け引き上手すぎて困ります！, 老婆请安分, Por favor compórtate esposa mía, Wife Please Be Obedient, Sweet slice-of-life love story: Wife, Let's love again, Una dulce historia de amor cotidiana: Esposa, volvamos a amarnos.
-- **Autor**: Flowers Haven't Bloomed 之画文化
+- **Autor**: 花还没开 (Flowers Haven't Bloomed)
 - **URL SEO**: https://jabrascan.net/books/WifePleaseBeObedient.html
 - **URL SPA**: https://jabrascan.net/#WifePleaseBeObedient
 - **Sinopsis**: Si pudieras volver atrás en el tiempo, ¿qué harías?
@@ -349,7 +349,7 @@ He tardado diez años en escribir este libro.
 
 ### Me convertí en el patrón de los villanos
 - **Clave**: MeConvertiEnPatronVillanos
-- **Nombres alternativos**: Became the Patron of Villains, 악당들의 후원자가 되었다
+- **Nombres alternativos**: Became the Patron of Villains, 악당들의 후원자가 되었다, The Patron of Villains, Raising Villains the Right Way
 - **Autor**: 봄한방울 (Bom Hanbangul)
 - **URL SEO**: https://jabrascan.net/books/MeConvertiEnPatronVillanos.html
 - **URL SPA**: https://jabrascan.net/#MeConvertiEnPatronVillanos
@@ -489,7 +489,7 @@ He tardado diez años en escribir este libro.
 ### Mis Esposas son Hermosos Demonios
 - **Clave**: MyWivesAreBeautifulDemons
 - **Nombres alternativos**: My Wives Are Beautiful Demons
-- **Autor**: Gaetol[개톨]
+- **Autor**: Katanexy
 - **URL SEO**: https://jabrascan.net/books/MyWivesAreBeautifulDemons.html
 - **URL SPA**: https://jabrascan.net/#MyWivesAreBeautifulDemons
 - **Sinopsis**: Vergil, un joven de 21 años, lleva una vida aparentemente sencilla en un mundo un tanto conflictivo. Su familia también es sencilla: aunque su padre ya no está vivo, su madre siempre ha estado a su lado, a pesar de ser un poco... agresiva. Pero eso ya no es tan raro hoy en día, ¿verdad?
