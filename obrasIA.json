@@ -207,11 +207,67 @@
     "faq": [
       {
         "pregunta": "¿Qué es Arifureta?",
-        "respuesta": "Arifureta es una novela ligera japonesa de fantasía e isekai escrita por Ryo Shirakome."
+        "respuesta": "Arifureta: From Commonplace to World's Strongest (Arifureta Shokugyō de Sekai Saikyō) es una serie japonesa de novelas ligeras de fantasía oscura e isekai escrita por Ryo Shirakome e ilustrada por Takayaki."
       },
       {
         "pregunta": "¿Quién es el protagonista de Arifureta?",
-        "respuesta": "El protagonista es Hajime Nagumo, un estudiante de secundaria transportado a otro mundo que posee la habilidad de alquimia."
+        "respuesta": "El protagonista es Hajime Nagumo, un estudiante de secundaria transportado junto a su clase a otro mundo que sobrevive a una traición en un abismo gracias a su habilidad de transmutación (alquimia)."
+      },
+      {
+        "pregunta": "¿Quiénes son los personajes principales de Arifureta?",
+        "respuesta": "Junto a Hajime Nagumo, los personajes centrales son la vampira Yue, la mujer-conejo Shea Haulia y la dragoniana Tio Klarus, además de sus compañeros de clase Kaori Shirasaki y Shizuku Yaegashi."
+      },
+      {
+        "pregunta": "¿En qué se diferencia la novela web de la novela ligera de Arifureta?",
+        "respuesta": "La novela web es el borrador original publicado gratuitamente en Shōsetsuka ni Narō, mientras que la novela ligera es la versión comercial editada por Overlap Bunko con correcciones, escenas ampliadas e ilustraciones oficiales de Takayaki."
+      },
+      {
+        "pregunta": "¿Cuántos volúmenes tiene la novela ligera de Arifureta?",
+        "respuesta": "El arco principal concluye en el volumen 13 de Overlap Bunko y el registro de la serie recoge 14 volúmenes más extras (con el volumen 14 publicado en diciembre de 2024 en Japón, enfocado en historias posteriores)."
+      },
+      {
+        "pregunta": "¿Qué es Arifureta Zero y qué relación tiene con la historia principal?",
+        "respuesta": "Arifureta Zero es la novela ligera precuela escrita por Ryo Shirakome que narra la historia de los Liberadores y la creación de los grandes laberintos siglos antes de la invocación de Hajime Nagumo."
+      },
+      {
+        "pregunta": "¿En qué orden se recomienda leer o ver Arifureta?",
+        "respuesta": "Se recomienda comenzar por la historia principal de Arifureta (novela ligera, manga o anime) hasta terminar el arco principal, y leer después la precuela Arifureta Zero para evitar adelantos sobre los secretos de los laberintos."
+      },
+      {
+        "pregunta": "¿Dónde leer las novelas de Arifureta de forma oficial en inglés y japonés?",
+        "respuesta": "En japonés se publican bajo el sello Overlap Bunko; en inglés, J-Novel Club edita las versiones digitales oficiales y Seven Seas Entertainment distribuye las ediciones impresas."
+      },
+      {
+        "pregunta": "¿A qué volúmenes de la novela ligera equivale la primera temporada del anime?",
+        "respuesta": "La primera temporada del anime (13 episodios, 2019) adapta los volúmenes 1 al 4 de la novela ligera, cubriendo la caída al abismo de Orcus y los primeros laberintos."
+      },
+      {
+        "pregunta": "¿A qué volúmenes de la novela ligera equivale la segunda temporada del anime?",
+        "respuesta": "La segunda temporada del anime (12 episodios, 2022) adapta los volúmenes 5 y 6 de la novela ligera."
+      },
+      {
+        "pregunta": "¿A qué volúmenes de la novela ligera equivale la tercera temporada del anime?",
+        "respuesta": "La tercera temporada del anime (16 episodios, emitida entre octubre de 2024 y febrero de 2025) adapta los volúmenes 7 al 10 de la novela ligera."
+      },
+      {
+        "pregunta": "¿Cuántas temporadas tiene el anime de Arifureta?",
+        "respuesta": "El anime vinculado a Asread, White Fox y studio MOTHER cuenta con tres temporadas televisivas emitidas entre 2019 y febrero de 2025 (42 episodios y 4 OVAs en el cómputo de la serie)."
+      },
+      {
+        "pregunta": "¿Está confirmada una cuarta temporada del anime de Arifureta?",
+        "respuesta": "No existe confirmación oficial ni fecha cerrada para una cuarta temporada tras el cierre de la tercera en febrero de 2025, pese a quedar pendientes los tramos finales de la novela."
+      },
+      {
+        "pregunta": "¿Cómo es la adaptación al manga de Arifureta?",
+        "respuesta": "El manga principal es ilustrado por RoGa y se serializa en Comic Gardo (Overlap) desde 2016, adaptando la historia de la novela ligera con cambios y recortes propios del medio."
+      },
+      {
+        "pregunta": "¿Dónde leer el manga de Arifureta de forma oficial en inglés y japonés?",
+        "respuesta": "En japonés está disponible en Comic Gardo (Overlap), mientras que en inglés Seven Seas Entertainment publica tanto la edición física como la digital."
+      },
+      {
+        "pregunta": "¿Existen mangas derivados o spin-offs de Arifureta además de la historia principal?",
+        "respuesta": "Sí. Además de la serie principal de RoGa, existen la adaptación al manga de la precuela Arifureta Zero (ilustrada por Ataru Kamichi) y el manga cómico en formato yonkoma Arifureta: I Love Isekai (ilustrado por Misaki Mori)."
       }
     ]
   },
