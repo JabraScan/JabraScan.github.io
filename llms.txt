@@ -1,6 +1,6 @@
 # JabraScan - Catálogo de Novelas
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Total de obras disponibles: 58
 
 ## Enlaces y Obras
