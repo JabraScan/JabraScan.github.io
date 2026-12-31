@@ -767,6 +767,7 @@
     "faqSecciones": {
       "📖 Información general": {
         "spoilers": 1,
+        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/general.webp",
         "preguntas": [
           {
             "pregunta": "¿Qué es Mis Tres Esposas son Hermosas Vampiros?",
@@ -788,6 +789,7 @@
       },
       "🧛 Personajes y relaciones": {
         "spoilers": 4,
+        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/personajes.webp",
         "preguntas": [
           {
           "pregunta": "¿Victor tiene harén en Mis Tres Esposas son Hermosas Vampiros?",
@@ -837,6 +839,7 @@
       },
       "⚔️ Evolución y poderes de Victor": {
         "spoilers": 5,
+        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/evolucionPoderes.webp",
         "preguntas": [
           {
             "pregunta": "¿Cómo empieza Victor y qué poderes tiene al principio de Mis Tres Esposas son Hermosas Vampiros?",
@@ -858,6 +861,7 @@
       },
       "🌙 Mundo sobrenatural": {
         "spoilers": 4,
+        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/MundoSobrenatural.webp",
         "preguntas": [
           {
             "pregunta": "¿Qué es Nightingale en Mis Tres Esposas son Hermosas Vampiros?",
@@ -883,6 +887,7 @@
       },
       "🌳 Mitología y divinidades": {
         "spoilers": 5,
+        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/mitologia.webp",
         "preguntas": [
           {
             "pregunta": "¿Qué son los Dragones de Sangre en Mis Tres Esposas son Hermosas Vampiros?",
@@ -908,6 +913,7 @@
       },
       "🌌 Cosmología y universo": {
         "spoilers": 5,
+        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/universo.webp",
         "preguntas": [
           {
             "pregunta": "¿Cómo está estructurado el universo de Mis Tres Esposas son Hermosas Vampiros?",
