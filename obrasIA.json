@@ -328,160 +328,232 @@
     ]
   },
   "MushokuTensei": {
-    "faq": [
-      {
-        "pregunta": "¿Qué es Mushoku Tensei: Jobless Reincarnation?",
-        "respuesta": "Mushoku Tensei: Jobless Reincarnation, conocida en japonés como 無職転生 ～異世界行ったら本気だす～, es una novela web japonesa de fantasía, aventura, magia y reencarnación (isekai) escrita por Rifujin na Magonote. Publicada originalmente en Shōsetsuka ni Narō en 2012, posteriormente recibió una edición como novela ligera ilustrada por Shirotaka (con licencia en inglés de Seven Seas Entertainment). La obra destaca por el desarrollo de sus personajes, su complejo mundo de fantasía y una historia centrada en el crecimiento personal y las segundas oportunidades."
+    "faqSecciones": {
+      "📖 Información general": {
+        "spoilers": 1,
+        "imgurl": "https://img.jabrascan.net/main/faq/general.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Qué es Mushoku Tensei: Jobless Reincarnation?",
+            "respuesta": "Mushoku Tensei: Jobless Reincarnation, conocida en japonés como 無職転生 ～異世界行ったら本気だす～, es una novela web japonesa de fantasía, aventura, magia y reencarnación (isekai) escrita por Rifujin na Magonote. Publicada originalmente en Shōsetsuka ni Narō en 2012, posteriormente recibió una edición como novela ligera ilustrada por Shirotaka (con licencia en inglés de Seven Seas Entertainment). La obra destaca por el desarrollo de sus personajes, su complejo mundo de fantasía y una historia centrada en el crecimiento personal y las segundas oportunidades."
+          },
+          {
+            "pregunta": "¿Qué género es Mushoku Tensei?",
+            "respuesta": "Mushoku Tensei pertenece principalmente a los géneros de fantasía, aventura, drama, romance e isekai. Combina reencarnación, magia, exploración, combates y desarrollo de personajes. Destaca por seguir diferentes etapas de la vida de Rudeus Greyrat, abordando temas como la madurez, la familia, las relaciones personales y las consecuencias de las decisiones."
+          },
+          {
+            "pregunta": "¿Mushoku Tensei tiene romance o harén?",
+            "respuesta": "Sí, Mushoku Tensei incluye romance y elementos de harén que adquieren importancia a medida que avanza la historia. Las relaciones sentimentales de Rudeus Greyrat forman parte de su desarrollo personal y de la evolución de su vida familiar. Sin embargo, la novela también dedica una parte importante de su argumento a la aventura, la magia y los conflictos del mundo fantástico. La obra presenta un tono que combina humor, drama y situaciones emocionalmente intensas, e incluye temas maduros como la sexualidad, las relaciones personales complejas, comportamientos moralmente cuestionables, violencia y conflictos familiares. Algunos de estos elementos pueden resultar incómodos para determinados lectores, por lo que conviene tenerlos en cuenta al elegir la novela."
+          },
+          {
+            "pregunta": "¿La novela Mushoku Tensei está terminada y cuántos volúmenes tiene?",
+            "respuesta": "Sí, la historia principal de Mushoku Tensei está finalizada. La novela web original consta de 24 volúmenes, mientras que su adaptación a novela ligera, escrita por Rifujin na Magonote e ilustrada por Shirotaka, concluyó con 26 volúmenes. También existen historias adicionales que amplían el universo y desarrollan acontecimientos relacionados con sus personajes."
+          },
+          {
+            "pregunta": "¿Quién es el protagonista de Mushoku Tensei?",
+            "respuesta": "El protagonista es Rudeus Greyrat, un joven que conserva los recuerdos de su vida anterior después de reencarnar en un mundo de magia y espadas. Dotado de un extraordinario talento mágico, destaca por su inteligencia, curiosidad y capacidad de aprendizaje. Su evolución personal, sus relaciones y los errores que intenta superar constituyen el eje principal de la novela."
+          },
+          {
+            "pregunta": "¿Quiénes son los personajes principales de Mushoku Tensei?",
+            "respuesta": "Además de Rudeus Greyrat, destacan Roxy Migurdia, una talentosa maga que se convierte en su primera maestra; Sylphiette, una amiga de la infancia con habilidades mágicas; y Eris Boreas Greyrat, una joven noble especializada en el combate con espada. También tienen un papel importante Paul Greyrat y Zenith Greyrat (padres de Rudeus en la familia Greyrat), Ruijerd Superdia y Orsted, cuyas relaciones y decisiones influyen en el desarrollo de la historia."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Qué género es Mushoku Tensei?",
-        "respuesta": "Mushoku Tensei pertenece principalmente a los géneros de fantasía, aventura, drama, romance e isekai. Combina reencarnación, magia, exploración, combates y desarrollo de personajes. Destaca por seguir diferentes etapas de la vida de Rudeus Greyrat, abordando temas como la madurez, la familia, las relaciones personales y las consecuencias de las decisiones."
+      "👥 Personajes principales": {
+        "spoilers": 2,
+        "imgurl": "https://img.jabrascan.net/main/faq/personajes.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Quién es Roxy Migurdia en Mushoku Tensei?",
+            "respuesta": "Roxy Migurdia es una maga de la raza Migurd que se convierte en la primera maestra de Rudeus Greyrat. Especializada en magia de agua, desempeña un papel fundamental en su formación y en su confianza para explorar el mundo exterior. Su relación con Rudeus evoluciona a lo largo de la novela y adquiere una gran importancia en su vida."
+          },
+          {
+            "pregunta": "¿Quién es Sylphiette en Mushoku Tensei?",
+            "respuesta": "Sylphiette, también conocida como Sylphie, es una amiga de la infancia de Rudeus Greyrat con un extraordinario talento mágico. Destaca por su personalidad amable, su dominio de la magia sin encantamientos y su evolución como personaje. Su relación con Rudeus constituye uno de los vínculos emocionales más importantes de la historia."
+          },
+          {
+            "pregunta": "¿Quién es Eris Boreas Greyrat en Mushoku Tensei?",
+            "respuesta": "Eris Boreas Greyrat es una joven noble de carácter impulsivo y gran talento para la esgrima. Inicialmente recibe clases de Rudeus, pero su relación evoluciona durante las aventuras que comparten. Destaca por su determinación, su crecimiento como espadachina y su importancia en diferentes etapas de la vida del protagonista."
+          },
+          {
+            "pregunta": "¿Quién es Ruijerd Superdia en Mushoku Tensei?",
+            "respuesta": "Ruijerd Superdia es un guerrero de la raza Superd que acompaña a Rudeus y Eris durante una parte importante de sus aventuras. Aunque su pueblo es temido y discriminado por acontecimientos del pasado, Ruijerd destaca por su sentido del honor, su habilidad en combate y su deseo de recuperar la reputación de los Superd."
+          },
+          {
+            "pregunta": "¿Quién es Ghislaine Dedoldia en Mushoku Tensei?",
+            "respuesta": "Ghislaine Dedoldia es una guerrera de la tribu bestia Dedoldia que ostenta el rango de Rey de la Espada (Sword King). Antigua compañera de Paul y Zenith en los Colmillos del Lobo Negro y tía de Linia Dedoldia, trabaja como guardaespaldas y maestra de esgrima de Eris Boreas Greyrat. Es una espadachina formidable que, gracias a la ayuda de Rudeus, aprende lectura y magia básica, y desempeña un papel crucial como protectora de los suyos y más tarde de Ariel."
+          },
+          {
+            "pregunta": "¿Quién es Nanahoshi Shizuka en Mushoku Tensei?",
+            "respuesta": "Nanahoshi Shizuka es una estudiante especial de la Universidad de Magia de Ranoa y una investigadora genial dedicada a los círculos mágicos. Proviene de Japón —el mismo mundo original que Rudeus— y era una de las dos adolescentes a las que él intentó salvar justo antes de morir. Fue invocada al Mundo de las Seis Caras sin reencarnar, donde fue encontrada y protegida por Orsted; su objetivo principal es crear un portal que le permita regresar a casa."
+          },
+          {
+            "pregunta": "¿Quién es Ariel Anemoi Asura en Mushoku Tensei?",
+            "respuesta": "Ariel Anemoi Asura es la segunda princesa del Reino de Asura y una figura clave en la lucha por el trono frente a su hermano. Inteligente, carismática y ambiciosa, se traslada a la Universidad de Magia de Ranoa —donde se convierte en presidenta del consejo estudiantil— para reclutar aliados, protegerse de sus enemigos y preparar su regreso político a Asura. Cuenta con el apoyo fiel de Luke Notos Greyrat, Sylphiette y, posteriormente, Ghislaine Dedoldia."
+          },
+          {
+            "pregunta": "¿Quiénes son Linia Dedoldia y Pursena Adoldia en Mushoku Tensei?",
+            "respuesta": "Linia Dedoldia (de la tribu gato y sobrina de Ghislaine Dedoldia) y Pursena Adoldia (de la tribu perro) son dos estudiantes de la raza bestia en la Universidad de Magia de Ranoa y candidatas a liderar sus respectivas tribus. Al principio actúan como las alborotadoras y delincuentes de la academia, pero tras enfrentarse a Rudeus Greyrat pasan a respetarlo y se convierten en sus fieles seguidoras y compañeras dentro de la institución."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Mushoku Tensei tiene romance o harén?",
-        "respuesta": "Sí, Mushoku Tensei incluye romance y elementos de harén que adquieren importancia a medida que avanza la historia. Las relaciones sentimentales de Rudeus Greyrat forman parte de su desarrollo personal y de la evolución de su vida familiar. Sin embargo, la novela también dedica una parte importante de su argumento a la aventura, la magia y los conflictos del mundo fantástico. La obra presenta un tono que combina humor, drama y situaciones emocionalmente intensas, e incluye temas maduros como la sexualidad, las relaciones personales complejas, comportamientos moralmente cuestionables, violencia y conflictos familiares. Algunos de estos elementos pueden resultar incómodos para determinados lectores, por lo que conviene tenerlos en cuenta al elegir la novela."
+      "👨👩👧 Familia y relaciones": {
+        "spoilers": 4,
+        "imgurl": "https://img.jabrascan.net/main/faq/familia.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Quién es Paul Greyrat en Mushoku Tensei?",
+            "respuesta": "Paul Greyrat es el padre de Rudeus, Norn y Aisha. De origen noble en la casa Notos Greyrat, renunció a su linaje por su estilo de vida restrictivo para convertirse en aventurero y líder del grupo Colmillos del Lobo Negro. Es un espadachín muy capaz, con dominio avanzado en los tres grandes estilos de espada (Dios de la Espada, Dios del Agua y Dios del Norte), aunque también es mujeriego e impulsivo. Tras el Incidente de Teletransportación dedica todos sus esfuerzos a buscar y reunir a su familia."
+          },
+          {
+            "pregunta": "¿Quién es Zenith Greyrat en Mushoku Tensei?",
+            "respuesta": "Zenith Greyrat (nacida Zenith Latreia) es la primera esposa de Paul Greyrat y la madre de Rudeus y Norn. Al igual que Paul, abandonó su familia noble para ser aventurera especializada en magia curativa y de antídotos antes de retirarse con él en Buena Village. Es una madre cariñosa pero estricta y devota de la fe de Milis. Tras el Incidente de Teletransportación queda atrapada en un cristal de maná en un laberinto. Después de ser rescatada permanece en un estado de aparente desconexión con su entorno, aunque posteriormente se descubre que posee capacidades especiales relacionadas con la telepatía y la condición de Miko."
+          },
+          {
+            "pregunta": "¿Quiénes son Lilia Greyrat, Norn Greyrat y Aisha Greyrat en Mushoku Tensei?",
+            "respuesta": "Lilia Greyrat es la antigua sirvienta de Paul y Zenith que, tras mantener una relación con Paul y quedarse embarazada, pasa a ser su segunda esposa y una fiel aliada del hogar Greyrat. Norn Greyrat es la hija de Paul y Zenith (hermana menor de Rudeus), una joven aplicada y muy apegada a su padre que inicialmente teme a Rudeus tras una discusión familiar. Aisha Greyrat es la hija de Lilia y media hermana menor de Rudeus; posee una inteligencia y talento excepcionales, aunque se dedica principalmente a gestionar las tareas de la casa siguiendo el ejemplo de su madre."
+          },
+          {
+            "pregunta": "¿Quiénes son Elinalise Dragonroad, Geese Nukadia y Talhand en Mushoku Tensei?",
+            "respuesta": "Elinalise Dragonroad, Geese Nukadia y Talhand son antiguos compañeros de aventuras de Paul y Zenith en el grupo Colmillos del Lobo Negro. Elinalise es una elfa afectada por una maldición que la obliga a mantener relaciones para sobrevivir, además de ser abuela de Sylphiette; acompaña a Roxy en la búsqueda de Rudeus y más tarde estudia en Ranoa. Geese es un hombre-bestia ingenioso, experto en tareas de apoyo, cocina y supervivencia que actúa como guía y aliado de Paul y Rudeus. Talhand es un enano robusto y mago de tierra veterano que colabora con el grupo durante las misiones de rescate."
+          },
+          {
+            "pregunta": "¿Quiénes son Zanoba Shirone y Cliff Grimoire en Mushoku Tensei?",
+            "respuesta": "Zanoba Shirone es un príncipe del Reino de Shirone con una fuerza y resistencia sobrehumanas debido a su condición de Niño Bendito. Siente una enorme pasión por las muñecas y figurillas, lo que lo convierte en discípulo y gran amigo de Rudeus Greyrat. Cliff Grimoire es un estudiante especial de la Universidad de Magia de Ranoa y un genio mágico vinculado a la Iglesia de Milis, además de nieto del papa de Milis. Destaca por sus conocimientos sobre maldiciones, círculos mágicos y creación de objetos mágicos. Ambos forman parte del círculo de amistades y colaboradores de Rudeus durante su etapa en Ranoa."
+          },
+          {
+            "pregunta": "¿Qué relación tienen Cliff Grimoire y Elinalise Dragonroad en Mushoku Tensei?",
+            "respuesta": "Cliff Grimoire y Elinalise Dragonroad mantienen una relación sentimental que comienza durante su etapa en la Universidad de Magia de Ranoa. Elinalise es una experimentada aventurera elfa afectada por una maldición que la obliga a mantener relaciones íntimas periódicamente para sobrevivir, mientras que Cliff es un talentoso mago especializado en investigación y objetos mágicos. A pesar de sus diferencias y de las dificultades provocadas por la maldición, ambos desarrollan una relación estable y finalmente se casan. Cliff dedica parte de sus investigaciones a encontrar métodos para contrarrestar los efectos de la maldición de Elinalise."
+          }
+        ]
       },
-      {
-        "pregunta": "¿La novela Mushoku Tensei está terminada y cuántos volúmenes tiene?",
-        "respuesta": "Sí, la historia principal de Mushoku Tensei está finalizada. La novela web original consta de 24 volúmenes, mientras que su adaptación a novela ligera, escrita por Rifujin na Magonote e ilustrada por Shirotaka, concluyó con 26 volúmenes. También existen historias adicionales que amplían el universo y desarrollan acontecimientos relacionados con sus personajes."
+      "⚔️ Personajes y poderes": {
+        "spoilers": 4,
+        "imgurl": "https://img.jabrascan.net/main/faq/poderes.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Quién es Orsted en Mushoku Tensei?",
+            "respuesta": "Orsted, conocido como el Dios Dragón (100.º Dios Dragón) y uno de los miembros más poderosos de los Siete Grandes Poderes, es uno de los personajes centrales del universo de Mushoku Tensei. Posee conocimientos extraordinarios sobre la historia del mundo, provoca temor o rechazo instintivo en quienes le ven y está relacionado con conflictos que trascienden las aventuras iniciales de Rudeus. En el anime cuenta con la voz de Kenjirō Tsuda."
+          },
+          {
+            "pregunta": "¿Quién es Hitogami en Mushoku Tensei?",
+            "respuesta": "Hitogami, también conocido como el Dios Humano o Man-God, es una misteriosa entidad que aparece ante Rudeus y le ofrece consejos sobre acontecimientos futuros. Sus verdaderas intenciones y su influencia sobre otros personajes constituyen uno de los grandes misterios de Mushoku Tensei."
+          },
+          {
+            "pregunta": "¿Quién es Laplace en Mushoku Tensei?",
+            "respuesta": "Laplace, conocido como el Dios Demonio Laplace, es una de las figuras históricas más influyentes del Mundo de las Seis Caras y uno de los antiguos responsables de las guerras entre humanos y demonios. Manipuló a la raza Superd durante el conflicto y dejó tras de sí el llamado Factor Laplace, una característica hereditaria que puede influir en las capacidades mágicas, la cantidad de maná y determinadas características físicas de algunos individuos. Fue sellado por los Tres Héroes, pero existe la profecía de que resucitará en el futuro para desatar una nueva guerra."
+          },
+          {
+            "pregunta": "¿Quién es Perugius Dola (el Rey Dragón Blindado) en Mushoku Tensei?",
+            "respuesta": "Perugius Dola, conocido como el Rey Dragón Blindado (Armored Dragon King), es un miembro de la raza Dragón y uno de los Tres Héroes que derrotaron al Dios Demonio Laplace. Mago de invocación de nivel Dios, vive en la fortaleza flotante Chaos Breaker acompañado por sus once espíritus familiares y su asistente Sylvaril. Vigilante y orgulloso, espera el regreso de Laplace para enfrentarlo de nuevo y también evalúa a quienes solicitan su apoyo político o mágico."
+          },
+          {
+            "pregunta": "¿Quién es Kishirika Kishirisu en Mushoku Tensei?",
+            "respuesta": "Kishirika Kishirisu es la Emperatriz Demonio Inmortal, prometida del Señor Demonio Badigadi y una figura milenaria muy conocida en el Continente Demonio. Aunque suele tener el aspecto de una niña hambrienta y carece de habilidad directa para el combate, posee un enorme poder latente y es famosa por su capacidad de poseer y otorgar doce tipos distintos de Ojos Demoníacos, incluyendo el Ojo de la Previsión que le concede a Rudeus."
+          },
+          {
+            "pregunta": "¿Qué importancia tienen los dioses y las figuras legendarias en Mushoku Tensei?",
+            "respuesta": "Los dioses y las figuras legendarias desempeñan un papel fundamental en la historia y la mitología de Mushoku Tensei. Entre ellos destacan Hitogami, conocido como el Dios Humano; Orsted, el Dios Dragón; Laplace, relacionado con el Dios Demonio y el Dios de la Técnica; y Perugius Dola, el Rey Dragón Blindado. Estas figuras están vinculadas a antiguas guerras, conflictos entre razas, acontecimientos históricos y poderes que influyen en el destino del Mundo de las Seis Caras. Sus relaciones y rivalidades adquieren importancia conforme avanza la novela."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Quién es el protagonista de Mushoku Tensei?",
-        "respuesta": "El protagonista es Rudeus Greyrat, un joven que conserva los recuerdos de su vida anterior después de reencarnar en un mundo de magia y espadas. Dotado de un extraordinario talento mágico, destaca por su inteligencia, curiosidad y capacidad de aprendizaje. Su evolución personal, sus relaciones y los errores que intenta superar constituyen el eje principal de la novela."
+      "🌍 Mundo y acontecimientos": {
+        "spoilers": 3,
+        "imgurl": "https://img.jabrascan.net/main/faq/mundo.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Qué es el Mundo de las Seis Caras en Mushoku Tensei?",
+            "respuesta": "El Mundo de las Seis Caras es el universo fantástico donde transcurre Mushoku Tensei. Está formado por diferentes continentes, reinos y territorios habitados por humanos, demonios y otras razas, e integra elementos clave como la Universidad de Magia de Ranoa, el Incidente de Teletransportación y los Siete Grandes Poderes. Su historia incluye antiguas guerras, poderosas organizaciones, sistemas de magia y conflictos relacionados con seres extraordinarios que influyen en el destino de sus habitantes."
+          },
+          {
+            "pregunta": "¿Qué es el Incidente de Teletransportación en Mushoku Tensei?",
+            "respuesta": "El Incidente de Teletransportación, también conocido como el Desastre de Maná o Incidente de Fittoa, es una catástrofe mágica que altera profundamente la vida de numerosos personajes de Mushoku Tensei. Una anomalía mágica afecta a la región de Fittoa, en el Reino de Asura, y provoca que sus habitantes sean transportados a diferentes lugares del Mundo de las Seis Caras. Este acontecimiento desencadena nuevas aventuras, separaciones familiares, misiones de búsqueda y rescate, y conflictos que influyen profundamente en el desarrollo posterior de Rudeus Greyrat y otros personajes."
+          },
+          {
+            "pregunta": "¿Qué es la Universidad de Magia de Ranoa en Mushoku Tensei?",
+            "respuesta": "La Universidad de Magia de Ranoa es una prestigiosa institución académica dedicada al estudio de la magia y sus diferentes disciplinas. Reúne a estudiantes de distintas razas y regiones, y constituye uno de los escenarios importantes de Mushoku Tensei. En ella se desarrollan nuevas relaciones, investigaciones mágicas y acontecimientos relevantes para Rudeus."
+          },
+          {
+            "pregunta": "¿Cuáles son los principales continentes y reinos de Mushoku Tensei?",
+            "respuesta": "El Mundo de las Seis Caras de Mushoku Tensei está dividido en diferentes continentes y territorios, entre los que destacan el Continente Central, el Continente Demonio, el Continente Milis, el Continente Begaritt y el Continente Divino. Entre sus principales territorios políticos se encuentran el Reino de Asura, el Reino de Shirone, el Reino de Ranoa y los territorios de la Alianza de los Tres Países Mágicos. Cada región presenta diferentes culturas, razas, sistemas políticos y tradiciones mágicas, y constituye el escenario de acontecimientos importantes durante los viajes de Rudeus Greyrat."
+          },
+          {
+            "pregunta": "¿Qué razas existen en el Mundo de las Seis Caras de Mushoku Tensei?",
+            "respuesta": "El Mundo de las Seis Caras de Mushoku Tensei está habitado por humanos, demonios, razas bestia, elfos, enanos y otros pueblos con características propias. Entre las razas más destacadas aparecen los Migurd, a la que pertenece Roxy Migurdia; los Superd, representados por Ruijerd Superdia; y diferentes tribus de la raza bestia, como los Dedoldia y Adoldia. También existen seres relacionados con los dragones y antiguas razas vinculadas a la historia del mundo. Las diferencias culturales, políticas y mágicas entre estos pueblos tienen una influencia importante en la novela."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Quiénes son los personajes principales de Mushoku Tensei?",
-        "respuesta": "Además de Rudeus Greyrat, destacan Roxy Migurdia, una talentosa maga que se convierte en su primera maestra; Sylphiette, una amiga de la infancia con habilidades mágicas; y Eris Boreas Greyrat, una joven noble especializada en el combate con espada. También tienen un papel importante Paul Greyrat y Zenith Greyrat (padres de Rudeus en la familia Greyrat), Ruijerd Superdia y Orsted, cuyas relaciones y decisiones influyen en el desarrollo de la historia."
+      "✨ Magia y grandes poderes": {
+        "spoilers": 2,
+        "imgurl": "https://img.jabrascan.net/main/faq/magia.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Cómo funciona la magia en Mushoku Tensei?",
+            "respuesta": "El sistema de magia de Mushoku Tensei se basa en el uso de maná y comprende diferentes disciplinas, como la magia elemental u ofensiva, curativa, de desintoxicación, de barrera y de invocación. Los hechizos se clasifican en siete rangos de dificultad y poder: principiante, intermedio, avanzado, santo, rey, emperador y dios. La magia elemental incluye disciplinas como agua, fuego, tierra y viento. Normalmente los hechizos requieren encantamientos, aunque determinados magos pueden ejecutarlos sin recitación. Rudeus Greyrat destaca especialmente por su extraordinaria capacidad de maná y su habilidad para utilizar magia sin encantamientos, desarrollada desde su infancia."
+          },
+          {
+            "pregunta": "¿Qué son los Siete Grandes Poderes en Mushoku Tensei?",
+            "respuesta": "Los Siete Grandes Poderes (Nana Dai-Rekkyō) son una clasificación de los siete guerreros considerados los más fuertes del Mundo de las Seis Caras, creada tras la Segunda Guerra Humano-Demonio y reflejada en monumentos de piedra que se actualizan automáticamente cuando un titular es derrotado. El grupo se divide en cuatro rangos superiores y tres inferiores: 1.º Dios de la Técnica (Laplace), 2.º Dios Dragón (Orsted), 3.º Dios de la Lucha (la Armadura del Dios de la Lucha), 4.º Dios Demonio (Laplace, sellado), 5.º Dios de la Muerte (Randolph Marianne), 6.º Dios de la Espada (Gal Farion) y 7.º Dios del Norte (Aleksander Rybak, Kalman III)."
+          },
+          {
+            "pregunta": "¿Cuáles son los tres grandes estilos de espada en Mushoku Tensei?",
+            "respuesta": "En Mushoku Tensei existen tres grandes escuelas de esgrima: el estilo Dios de la Espada, centrado en la velocidad, la iniciativa y los ataques decisivos; el estilo Dios del Agua, especializado en defensa, lectura del adversario y contraataques; y el estilo Dios del Norte, caracterizado por su versatilidad, técnicas poco convencionales y capacidad de adaptación. Los espadachines progresan mediante rangos de habilidad y pueden especializarse en uno o varios estilos. Personajes como Paul Greyrat, Eris Boreas Greyrat y Ghislaine Dedoldia destacan por su dominio de estas disciplinas."
+          },
+          {
+            "pregunta": "¿Qué son los Ojos Demoníacos en Mushoku Tensei?",
+            "respuesta": "Los Ojos Demoníacos son habilidades sobrenaturales especiales que permiten percibir información o fenómenos que normalmente resultan invisibles. Existen diferentes tipos, cada uno con capacidades particulares, como anticipar movimientos futuros, mejorar la percepción o detectar determinadas características de otros seres. Kishirika Kishirisu, conocida como la Emperatriz Demonio Inmortal, posee la capacidad de conceder distintos Ojos Demoníacos. Rudeus Greyrat recibe de ella el Ojo de la Previsión, que le permite anticipar movimientos durante los enfrentamientos."
+          },
+          {
+            "pregunta": "¿Qué es el Factor Laplace en Mushoku Tensei?",
+            "respuesta": "El Factor Laplace es una característica hereditaria relacionada con el legado de Laplace que aparece en determinados individuos del Mundo de las Seis Caras. Puede influir en la cantidad de maná, las capacidades mágicas y determinadas características físicas de quienes lo poseen. Su existencia está relacionada con acontecimientos históricos y con la influencia de Laplace sobre generaciones posteriores. Este factor ayuda a explicar algunas particularidades de personajes importantes de Mushoku Tensei."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Quién es Roxy Migurdia en Mushoku Tensei?",
-        "respuesta": "Roxy Migurdia es una maga de la raza Migurd que se convierte en la primera maestra de Rudeus Greyrat. Especializada en magia de agua, desempeña un papel fundamental en su formación y en su confianza para explorar el mundo exterior. Su relación con Rudeus evoluciona a lo largo de la novela y adquiere una gran importancia en su vida."
+      "📚 Novelas y manga": {
+        "spoilers": 2,
+        "imgurl": "https://img.jabrascan.net/main/faq/manga.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Qué es Mushoku Tensei: Redundant Reincarnation?",
+            "respuesta": "Mushoku Tensei: Redundant Reincarnation es una colección de historias adicionales y epílogos posteriores al cierre de la trama principal, escritos por Rifujin na Magonote. Estas narraciones profundizan en la vida cotidiana, las relaciones familiares y el futuro de diversos personajes, ofreciendo información complementaria para quienes han terminado la novela original."
+          },
+          {
+            "pregunta": "¿Mushoku Tensei tiene manga?",
+            "respuesta": "Sí, Mushoku Tensei cuenta con una adaptación oficial a manga ilustrada por Yuka Fujikawa, cuya publicación comenzó en Japón en 2014. El manga adapta la historia de Rudeus Greyrat mediante ilustraciones y una narración visual, ofreciendo una alternativa a la novela ligera. Además de la adaptación principal, existen mangas derivados que amplían el universo de Mushoku Tensei, entre ellos Mushoku Tensei: Roxy Gets Serious, centrado en Roxy Migurdia. Se puede leer el manga en español en ManhwaCenter."
+          },
+          {
+            "pregunta": "¿Qué es Mushoku Tensei: Roxy Gets Serious?",
+            "respuesta": "Mushoku Tensei: Roxy Gets Serious (無職転生 ～ロキシーだって本気です～) es un manga spin-off de 12 volúmenes, basado en el universo creado por Rifujin na Magonote e ilustrado por Shoko Iwami, centrado en la juventud, la formación mágica y el recorrido de Roxy Migurdia antes de conocer a Rudeus Greyrat."
+          },
+          {
+            "pregunta": "¿En qué orden conviene leer las novelas y mangas o ver el anime de Mushoku Tensei?",
+            "respuesta": "Para conocer la historia de Mushoku Tensei: Jobless Reincarnation con el mayor nivel de detalle, se recomienda comenzar por la novela ligera principal de Rifujin na Magonote, compuesta por 26 volúmenes, que desarrolla cronológicamente la vida de Rudeus Greyrat y constituye la versión más completa de la historia. Después de finalizarla, puede continuarse con Mushoku Tensei: Redundant Reincarnation, una colección de historias adicionales que amplía acontecimientos posteriores al argumento principal y profundiza en las relaciones familiares y el futuro de diversos personajes. El manga principal ilustrado por Yuka Fujikawa adapta la misma historia mediante una narración visual, por lo que puede leerse como alternativa o complemento a la novela ligera. Mushoku Tensei: Roxy Gets Serious es un manga derivado centrado en el pasado de Roxy Migurdia y puede leerse de forma independiente, aunque resulta recomendable conocer previamente al personaje mediante la obra principal. El anime producido por Studio Bind adapta progresivamente la novela ligera y debe verse siguiendo el orden de emisión de sus temporadas, comenzando por la primera, continuando con la segunda y después con la tercera. Las novelas, el manga y el anime comparten la historia principal, pero presentan diferencias en el nivel de detalle y en determinados acontecimientos adaptados."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Quién es Sylphiette en Mushoku Tensei?",
-        "respuesta": "Sylphiette, también conocida como Sylphie, es una amiga de la infancia de Rudeus Greyrat con un extraordinario talento mágico. Destaca por su personalidad amable, su dominio de la magia sin encantamientos y su evolución como personaje. Su relación con Rudeus constituye uno de los vínculos emocionales más importantes de la historia."
-      },
-      {
-        "pregunta": "¿Quién es Eris Boreas Greyrat en Mushoku Tensei?",
-        "respuesta": "Eris Boreas Greyrat es una joven noble de carácter impulsivo y gran talento para la esgrima. Inicialmente recibe clases de Rudeus, pero su relación evoluciona durante las aventuras que comparten. Destaca por su determinación, su crecimiento como espadachina y su importancia en diferentes etapas de la vida del protagonista."
-      },
-      {
-        "pregunta": "¿Quién es Paul Greyrat en Mushoku Tensei?",
-        "respuesta": "Paul Greyrat es el padre de Rudeus, Norn y Aisha. De origen noble en la casa Notos Greyrat, renunció a su linaje por su estilo de vida restrictivo para convertirse en aventurero y líder del grupo Colmillos del Lobo Negro. Es un espadachín muy capaz, con dominio avanzado en los tres grandes estilos de espada (Dios de la Espada, Dios del Agua y Dios del Norte), aunque también es mujeriego e impulsivo. Tras el Incidente de Teletransportación dedica todos sus esfuerzos a buscar y reunir a su familia."
-      },
-      {
-        "pregunta": "¿Quién es Zenith Greyrat en Mushoku Tensei?",
-        "respuesta": "Zenith Greyrat (nacida Zenith Latreia) es la primera esposa de Paul Greyrat y la madre de Rudeus y Norn. Al igual que Paul, abandonó su familia noble para ser aventurera especializada en magia curativa y de antídotos antes de retirarse con él en Buena Village. Es una madre cariñosa pero estricta y devota de la fe de Milis. Tras el Incidente de Teletransportación queda atrapada en un cristal de maná en un laberinto. Después de ser rescatada permanece en un estado de aparente desconexión con su entorno, aunque posteriormente se descubre que posee capacidades especiales relacionadas con la telepatía y la condición de Miko."
-      },
-      {
-        "pregunta": "¿Quiénes son Lilia Greyrat, Norn Greyrat y Aisha Greyrat en Mushoku Tensei?",
-        "respuesta": "Lilia Greyrat es la antigua sirvienta de Paul y Zenith que, tras mantener una relación con Paul y quedarse embarazada, pasa a ser su segunda esposa y una fiel aliada del hogar Greyrat. Norn Greyrat es la hija de Paul y Zenith (hermana menor de Rudeus), una joven aplicada y muy apegada a su padre que inicialmente teme a Rudeus tras una discusión familiar. Aisha Greyrat es la hija de Lilia y media hermana menor de Rudeus; posee una inteligencia y talento excepcionales, aunque se dedica principalmente a gestionar las tareas de la casa siguiendo el ejemplo de su madre."
-      },
-      {
-        "pregunta": "¿Quién es Ruijerd Superdia en Mushoku Tensei?",
-        "respuesta": "Ruijerd Superdia es un guerrero de la raza Superd que acompaña a Rudeus y Eris durante una parte importante de sus aventuras. Aunque su pueblo es temido y discriminado por acontecimientos del pasado, Ruijerd destaca por su sentido del honor, su habilidad en combate y su deseo de recuperar la reputación de los Superd."
-      },
-      {
-        "pregunta": "¿Quién es Ghislaine Dedoldia en Mushoku Tensei?",
-        "respuesta": "Ghislaine Dedoldia es una guerrera de la tribu bestia Dedoldia que ostenta el rango de Rey de la Espada (Sword King). Antigua compañera de Paul y Zenith en los Colmillos del Lobo Negro y tía de Linia Dedoldia, trabaja como guardaespaldas y maestra de esgrima de Eris Boreas Greyrat. Es una espadachina formidable que, gracias a la ayuda de Rudeus, aprende lectura y magia básica, y desempeña un papel crucial como protectora de los suyos y más tarde de Ariel."
-      },
-      {
-        "pregunta": "¿Quiénes son Elinalise Dragonroad, Geese Nukadia y Talhand en Mushoku Tensei?",
-        "respuesta": "Elinalise Dragonroad, Geese Nukadia y Talhand son antiguos compañeros de aventuras de Paul y Zenith en el grupo Colmillos del Lobo Negro. Elinalise es una elfa afectada por una maldición que la obliga a mantener relaciones para sobrevivir, además de ser abuela de Sylphiette; acompaña a Roxy en la búsqueda de Rudeus y más tarde estudia en Ranoa. Geese es un hombre-bestia ingenioso, experto en tareas de apoyo, cocina y supervivencia que actúa como guía y aliado de Paul y Rudeus. Talhand es un enano robusto y mago de tierra veterano que colabora con el grupo durante las misiones de rescate."
-      },
-      {
-        "pregunta": "¿Quién es Nanahoshi Shizuka en Mushoku Tensei?",
-        "respuesta": "Nanahoshi Shizuka es una estudiante especial de la Universidad de Magia de Ranoa y una investigadora genial dedicada a los círculos mágicos. Proviene de Japón —el mismo mundo original que Rudeus— y era una de las dos adolescentes a las que él intentó salvar justo antes de morir. Fue invocada al Mundo de las Seis Caras sin reencarnar, donde fue encontrada y protegida por Orsted; su objetivo principal es crear un portal que le permita regresar a casa."
-      },
-      {
-        "pregunta": "¿Quién es Ariel Anemoi Asura en Mushoku Tensei?",
-        "respuesta": "Ariel Anemoi Asura es la segunda princesa del Reino de Asura y una figura clave en la lucha por el trono frente a su hermano. Inteligente, carismática y ambiciosa, se traslada a la Universidad de Magia de Ranoa —donde se convierte en presidenta del consejo estudiantil— para reclutar aliados, protegerse de sus enemigos y preparar su regreso político a Asura. Cuenta con el apoyo fiel de Luke Notos Greyrat, Sylphiette y, posteriormente, Ghislaine Dedoldia."
-      },
-      {
-        "pregunta": "¿Quiénes son Linia Dedoldia y Pursena Adoldia en Mushoku Tensei?",
-        "respuesta": "Linia Dedoldia (de la tribu gato y sobrina de Ghislaine Dedoldia) y Pursena Adoldia (de la tribu perro) son dos estudiantes de la raza bestia en la Universidad de Magia de Ranoa y candidatas a liderar sus respectivas tribus. Al principio actúan como las alborotadoras y delincuentes de la academia, pero tras enfrentarse a Rudeus Greyrat pasan a respetarlo y se convierten en sus fieles seguidoras y compañeras dentro de la institución."
-      },
-      {
-        "pregunta": "¿Quiénes son Zanoba Shirone y Cliff Grimoire en Mushoku Tensei?",
-        "respuesta": "Zanoba Shirone es un príncipe del Reino de Shirone con una fuerza y resistencia sobrehumanas debido a su condición de Niño Bendito. Siente una enorme pasión por las muñecas y figurillas, lo que lo convierte en discípulo y gran amigo de Rudeus Greyrat. Cliff Grimoire es un estudiante especial de la Universidad de Magia de Ranoa y un genio mágico vinculado a la Iglesia de Milis, además de nieto del papa de Milis. Destaca por sus conocimientos sobre maldiciones, círculos mágicos y creación de objetos mágicos. Ambos forman parte del círculo de amistades y colaboradores de Rudeus durante su etapa en Ranoa."
-      },
-      {
-        "pregunta": "¿Qué relación tienen Cliff Grimoire y Elinalise Dragonroad en Mushoku Tensei?",
-        "respuesta": "Cliff Grimoire y Elinalise Dragonroad mantienen una relación sentimental que comienza durante su etapa en la Universidad de Magia de Ranoa. Elinalise es una experimentada aventurera elfa afectada por una maldición que la obliga a mantener relaciones íntimas periódicamente para sobrevivir, mientras que Cliff es un talentoso mago especializado en investigación y objetos mágicos. A pesar de sus diferencias y de las dificultades provocadas por la maldición, ambos desarrollan una relación estable y finalmente se casan. Cliff dedica parte de sus investigaciones a encontrar métodos para contrarrestar los efectos de la maldición de Elinalise."
-      },
-      {
-        "pregunta": "¿Quién es Orsted en Mushoku Tensei?",
-        "respuesta": "Orsted, conocido como el Dios Dragón (100.º Dios Dragón) y uno de los miembros más poderosos de los Siete Grandes Poderes, es uno de los personajes centrales del universo de Mushoku Tensei. Posee conocimientos extraordinarios sobre la historia del mundo, provoca temor o rechazo instintivo en quienes le ven y está relacionado con conflictos que trascienden las aventuras iniciales de Rudeus. En el anime cuenta con la voz de Kenjirō Tsuda."
-      },
-      {
-        "pregunta": "¿Quién es Hitogami en Mushoku Tensei?",
-        "respuesta": "Hitogami, también conocido como el Dios Humano o Man-God, es una misteriosa entidad que aparece ante Rudeus y le ofrece consejos sobre acontecimientos futuros. Sus verdaderas intenciones y su influencia sobre otros personajes constituyen uno de los grandes misterios de Mushoku Tensei."
-      },
-      {
-        "pregunta": "¿Quién es Laplace en Mushoku Tensei?",
-        "respuesta": "Laplace, conocido como el Dios Demonio Laplace, es una de las figuras históricas más influyentes del Mundo de las Seis Caras y uno de los antiguos responsables de las guerras entre humanos y demonios. Manipuló a la raza Superd durante el conflicto y dejó tras de sí el llamado Factor Laplace, una característica hereditaria que puede influir en las capacidades mágicas, la cantidad de maná y determinadas características físicas de algunos individuos. Fue sellado por los Tres Héroes, pero existe la profecía de que resucitará en el futuro para desatar una nueva guerra."
-      },
-      {
-        "pregunta": "¿Quién es Perugius Dola (el Rey Dragón Blindado) en Mushoku Tensei?",
-        "respuesta": "Perugius Dola, conocido como el Rey Dragón Blindado (Armored Dragon King), es un miembro de la raza Dragón y uno de los Tres Héroes que derrotaron al Dios Demonio Laplace. Mago de invocación de nivel Dios, vive en la fortaleza flotante Chaos Breaker acompañado por sus once espíritus familiares y su asistente Sylvaril. Vigilante y orgulloso, espera el regreso de Laplace para enfrentarlo de nuevo y también evalúa a quienes solicitan su apoyo político o mágico."
-      },
-      {
-        "pregunta": "¿Quién es Kishirika Kishirisu en Mushoku Tensei?",
-        "respuesta": "Kishirika Kishirisu es la Emperatriz Demonio Inmortal, prometida del Señor Demonio Badigadi y una figura milenaria muy conocida en el Continente Demonio. Aunque suele tener el aspecto de una niña hambrienta y carece de habilidad directa para el combate, posee un enorme poder latente y es famosa por su capacidad de poseer y otorgar doce tipos distintos de Ojos Demoníacos, incluyendo el Ojo de la Previsión que le concede a Rudeus."
-      },
-      {
-        "pregunta": "¿Qué es el Mundo de las Seis Caras en Mushoku Tensei?",
-        "respuesta": "El Mundo de las Seis Caras es el universo fantástico donde transcurre Mushoku Tensei. Está formado por diferentes continentes, reinos y territorios habitados por humanos, demonios y otras razas, e integra elementos clave como la Universidad de Magia de Ranoa, el Incidente de Teletransportación y los Siete Grandes Poderes. Su historia incluye antiguas guerras, poderosas organizaciones, sistemas de magia y conflictos relacionados con seres extraordinarios que influyen en el destino de sus habitantes."
-      },
-      {
-        "pregunta": "¿Cómo funciona la magia en Mushoku Tensei?",
-        "respuesta": "El sistema de magia de Mushoku Tensei se basa en el uso de maná y comprende diferentes disciplinas, como la magia elemental u ofensiva, curativa, de desintoxicación, de barrera y de invocación. Los hechizos se clasifican en siete rangos de dificultad y poder: principiante, intermedio, avanzado, santo, rey, emperador y dios. La magia elemental incluye disciplinas como agua, fuego, tierra y viento. Normalmente los hechizos requieren encantamientos, aunque determinados magos pueden ejecutarlos sin recitación. Rudeus Greyrat destaca especialmente por su extraordinaria capacidad de maná y su habilidad para utilizar magia sin encantamientos, desarrollada desde su infancia."
-      },
-      {
-        "pregunta": "¿Qué es el Incidente de Teletransportación en Mushoku Tensei?",
-        "respuesta": "El Incidente de Teletransportación, también conocido como el Desastre de Maná o Incidente de Fittoa, es una catástrofe mágica que altera profundamente la vida de numerosos personajes de Mushoku Tensei. Una anomalía mágica afecta a la región de Fittoa, en el Reino de Asura, y provoca que sus habitantes sean transportados a diferentes lugares del Mundo de las Seis Caras. Este acontecimiento desencadena nuevas aventuras, separaciones familiares, misiones de búsqueda y rescate, y conflictos que influyen profundamente en el desarrollo posterior de Rudeus Greyrat y otros personajes."
-      },
-      {
-        "pregunta": "¿Qué es la Universidad de Magia de Ranoa en Mushoku Tensei?",
-        "respuesta": "La Universidad de Magia de Ranoa es una prestigiosa institución académica dedicada al estudio de la magia y sus diferentes disciplinas. Reúne a estudiantes de distintas razas y regiones, y constituye uno de los escenarios importantes de Mushoku Tensei. En ella se desarrollan nuevas relaciones, investigaciones mágicas y acontecimientos relevantes para Rudeus."
-      },
-      {
-        "pregunta": "¿Qué son los Siete Grandes Poderes en Mushoku Tensei?",
-        "respuesta": "Los Siete Grandes Poderes (Nana Dai-Rekkyō) son una clasificación de los siete guerreros considerados los más fuertes del Mundo de las Seis Caras, creada tras la Segunda Guerra Humano-Demonio y reflejada en monumentos de piedra que se actualizan automáticamente cuando un titular es derrotado. El grupo se divide en cuatro rangos superiores y tres inferiores: 1.º Dios de la Técnica (Laplace), 2.º Dios Dragón (Orsted), 3.º Dios de la Lucha (la Armadura del Dios de la Lucha), 4.º Dios Demonio (Laplace, sellado), 5.º Dios de la Muerte (Randolph Marianne), 6.º Dios de la Espada (Gal Farion) y 7.º Dios del Norte (Aleksander Rybak, Kalman III)."
-      },
-      {
-        "pregunta": "¿Qué es Mushoku Tensei: Redundant Reincarnation?",
-        "respuesta": "Mushoku Tensei: Redundant Reincarnation es una colección de historias adicionales y epílogos posteriores al cierre de la trama principal, escritos por Rifujin na Magonote. Estas narraciones profundizan en la vida cotidiana, las relaciones familiares y el futuro de diversos personajes, ofreciendo información complementaria para quienes han terminado la novela original."
-      },
-      {
-        "pregunta": "¿Mushoku Tensei tiene manga?",
-        "respuesta": "Sí, Mushoku Tensei cuenta con una adaptación oficial a manga ilustrada por Yuka Fujikawa, cuya publicación comenzó en Japón en 2014. El manga adapta la historia de Rudeus Greyrat mediante ilustraciones y una narración visual, ofreciendo una alternativa a la novela ligera. Además de la adaptación principal, existen mangas derivados que amplían el universo de Mushoku Tensei, entre ellos Mushoku Tensei: Roxy Gets Serious, centrado en Roxy Migurdia. Se puede leer el manga en español en ManhwaCenter."
-      },
-      {
-        "pregunta": "¿Qué es Mushoku Tensei: Roxy Gets Serious?",
-        "respuesta": "Mushoku Tensei: Roxy Gets Serious (無職転生 ～ロキシーだって本気です～) es un manga spin-off de 12 volúmenes, basado en el universo creado por Rifujin na Magonote e ilustrado por Shoko Iwami, centrado en la juventud, la formación mágica y el recorrido de Roxy Migurdia antes de conocer a Rudeus Greyrat."
-      },
-      {
-        "pregunta": "¿Mushoku Tensei tiene adaptación al anime?",
-        "respuesta": "Sí, Mushoku Tensei: Jobless Reincarnation cuenta con una adaptación oficial al anime producida por Studio Bind, estrenada en Japón en enero de 2021. La serie adapta las aventuras de Rudeus Greyrat y cuenta con tres temporadas emitidas —incluida la tercera temporada estrenada en julio de 2026—, con continuidad prevista en el estudio. La novela original ofrece una narración más extensa de los pensamientos del protagonista y numerosos detalles sobre los personajes y el universo."
-      },
-      {
-        "pregunta": "¿Cuántas temporadas tiene el anime de Mushoku Tensei?",
-        "respuesta": "El anime Mushoku Tensei: Jobless Reincarnation, producido por Studio Bind, cuenta con tres temporadas estrenadas. La primera temporada tiene 23 episodios, la segunda consta de 24 episodios principales y un episodio especial inicial, y la tercera cuenta con una primera parte de 14 episodios emitidos en 2026. La segunda parte de la tercera temporada está anunciada para 2027."
-      },
-      {
-        "pregunta": "¿Cuándo se estrenaron las temporadas del anime de Mushoku Tensei?",
-        "respuesta": "La primera temporada de Mushoku Tensei: Jobless Reincarnation se emitió en Japón en dos partes durante 2021, de enero a marzo y de octubre a diciembre. La segunda temporada se estrenó en julio de 2023 y se dividió en dos partes: de julio a septiembre de 2023 y de abril a julio de 2024. La tercera temporada comenzó en julio de 2026 y su primera parte concluyó en septiembre del mismo año. La segunda parte de la tercera temporada está anunciada para 2027."
-      },
-      {
-        "pregunta": "¿Qué parte de la novela ligera adapta cada temporada de Mushoku Tensei?",
-        "respuesta": "La primera temporada del anime Mushoku Tensei: Jobless Reincarnation adapta principalmente los volúmenes 1 al 6 de la novela ligera, incluyendo la infancia de Rudeus Greyrat, su formación mágica con Roxy Migurdia, su relación con Sylphiette y Eris Boreas Greyrat, el Incidente de Teletransportación y las aventuras por el Continente Demonio junto a Ruijerd Superdia. La segunda temporada adapta principalmente los volúmenes 7 al 12, abordando la adolescencia de Rudeus, su etapa como aventurero, su ingreso en la Universidad de Magia de Ranoa, el reencuentro con Sylphiette y la búsqueda de su familia. Su episodio especial inicial desarrolla acontecimientos relacionados con Sylphiette y Ariel Anemoi Asura. La tercera temporada continúa la historia y comienza adaptando material del volumen 14, incluyendo acontecimientos relacionados con Eris Boreas Greyrat, Perugius Dola y nuevos conflictos del Mundo de las Seis Caras."
-      },
-      {
-        "pregunta": "¿En qué orden conviene leer las novelas y mangas o ver el anime de Mushoku Tensei?",
-        "respuesta": "Para conocer la historia de Mushoku Tensei: Jobless Reincarnation con el mayor nivel de detalle, se recomienda comenzar por la novela ligera principal de Rifujin na Magonote, compuesta por 26 volúmenes, que desarrolla cronológicamente la vida de Rudeus Greyrat y constituye la versión más completa de la historia. Después de finalizarla, puede continuarse con Mushoku Tensei: Redundant Reincarnation, una colección de historias adicionales que amplía acontecimientos posteriores al argumento principal y profundiza en las relaciones familiares y el futuro de diversos personajes. El manga principal ilustrado por Yuka Fujikawa adapta la misma historia mediante una narración visual, por lo que puede leerse como alternativa o complemento a la novela ligera. Mushoku Tensei: Roxy Gets Serious es un manga derivado centrado en el pasado de Roxy Migurdia y puede leerse de forma independiente, aunque resulta recomendable conocer previamente al personaje mediante la obra principal. El anime producido por Studio Bind adapta progresivamente la novela ligera y debe verse siguiendo el orden de emisión de sus temporadas, comenzando por la primera, continuando con la segunda y después con la tercera. Las novelas, el manga y el anime comparten la historia principal, pero presentan diferencias en el nivel de detalle y en determinados acontecimientos adaptados."
+      "🎬 Anime y adaptaciones": {
+        "spoilers": 4,
+        "imgurl": "https://img.jabrascan.net/main/faq/anime.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Mushoku Tensei tiene adaptación al anime?",
+            "respuesta": "Sí, Mushoku Tensei: Jobless Reincarnation cuenta con una adaptación oficial al anime producida por Studio Bind, estrenada en Japón en enero de 2021. La serie adapta las aventuras de Rudeus Greyrat y cuenta con tres temporadas emitidas —incluida la tercera temporada estrenada en julio de 2026—, con continuidad prevista en el estudio. La novela original ofrece una narración más extensa de los pensamientos del protagonista y numerosos detalles sobre los personajes y el universo."
+          },
+          {
+            "pregunta": "¿Cuántas temporadas tiene el anime de Mushoku Tensei?",
+            "respuesta": "El anime Mushoku Tensei: Jobless Reincarnation, producido por Studio Bind, cuenta con tres temporadas estrenadas. La primera temporada tiene 23 episodios, la segunda consta de 24 episodios principales y un episodio especial inicial, y la tercera cuenta con una primera parte de 14 episodios emitidos en 2026. La segunda parte de la tercera temporada está anunciada para 2027."
+          },
+          {
+            "pregunta": "¿Cuándo se estrenaron las temporadas del anime de Mushoku Tensei?",
+            "respuesta": "La primera temporada de Mushoku Tensei: Jobless Reincarnation se emitió en Japón en dos partes durante 2021, de enero a marzo y de octubre a diciembre. La segunda temporada se estrenó en julio de 2023 y se dividió en dos partes: de julio a septiembre de 2023 y de abril a julio de 2024. La tercera temporada comenzó en julio de 2026 y su primera parte concluyó en septiembre del mismo año. La segunda parte de la tercera temporada está anunciada para 2027."
+          },
+          {
+            "pregunta": "¿Qué parte de la novela ligera adapta cada temporada de Mushoku Tensei?",
+            "respuesta": "La primera temporada del anime Mushoku Tensei: Jobless Reincarnation adapta principalmente los volúmenes 1 al 6 de la novela ligera, incluyendo la infancia de Rudeus Greyrat, su formación mágica con Roxy Migurdia, su relación con Sylphiette y Eris Boreas Greyrat, el Incidente de Teletransportación y las aventuras por el Continente Demonio junto a Ruijerd Superdia. La segunda temporada adapta principalmente los volúmenes 7 al 12, abordando la adolescencia de Rudeus, su etapa como aventurero, su ingreso en la Universidad de Magia de Ranoa, el reencuentro con Sylphiette y la búsqueda de su familia. Su episodio especial inicial desarrolla acontecimientos relacionados con Sylphiette y Ariel Anemoi Asura. La tercera temporada continúa la historia y comienza adaptando material del volumen 14, incluyendo acontecimientos relacionados con Eris Boreas Greyrat, Perugius Dola y nuevos conflictos del Mundo de las Seis Caras."
+          }
+        ]
       }
-    ]
+    }
   },
   "CityOfWitches": {
     "faq": [
@@ -767,7 +839,7 @@
     "faqSecciones": {
       "📖 Información general": {
         "spoilers": 1,
-        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/general.webp",
+        "imgurl": "https://img.jabrascan.net/main/faq/general.webp",
         "preguntas": [
           {
             "pregunta": "¿Qué es Mis Tres Esposas son Hermosas Vampiros?",
@@ -789,7 +861,7 @@
       },
       "🧛 Personajes y relaciones": {
         "spoilers": 4,
-        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/personajes.webp",
+        "imgurl": "https://img.jabrascan.net/main/faq/personajes.webp",
         "preguntas": [
           {
           "pregunta": "¿Victor tiene harén en Mis Tres Esposas son Hermosas Vampiros?",
@@ -839,7 +911,7 @@
       },
       "⚔️ Evolución y poderes de Victor": {
         "spoilers": 5,
-        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/evolucionPoderes.webp",
+        "imgurl": "https://img.jabrascan.net/main/faq/evolucionPoderes.webp",
         "preguntas": [
           {
             "pregunta": "¿Cómo empieza Victor y qué poderes tiene al principio de Mis Tres Esposas son Hermosas Vampiros?",
@@ -861,14 +933,14 @@
       },
       "🌙 Mundo sobrenatural": {
         "spoilers": 4,
-        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/MundoSobrenatural.webp",
+        "imgurl": "https://img.jabrascan.net/main/faq/MundoSobrenatural.webp",
         "preguntas": [
           {
             "pregunta": "¿Qué es Nightingale en Mis Tres Esposas son Hermosas Vampiros?",
             "respuesta": "Nightingale (también conocido como Vampire World, con la City of Moonlight como asentamiento principal) es el planeta natal y centro histórico de la civilización de los vampiros nobles. Es considerablemente más grande que la Tierra, se encuentra bajo una noche perpetua e iluminado por dos lunas. Originalmente el nombre se refería a la City of Moonlight, el asentamiento fundado por Vlad Dracula Tepes. Con el tiempo pasó a designar tanto la ciudad-capital como el reino vampírico completo y, finalmente, el planeta entero. En él se encuentran los cuatro condados tradicionales (Snow, Scarlett, Fulger y Adrasteia), las Wildlands, Tartarus Gate, Warfall y el acceso a Limbo."
           },
           {
-            "pregunta": "¿Cuál es la importancia de Nightingale en el Imperio Elderblood?",
+            "pregunta": "¿Cuál es la importancia de Nightingale en el Imperio Elderblood en Mis Tres Esposas son Hermosas Vampiros?",
             "respuesta": "Nightingale pasa de ser el reino independiente de Vlad Dracula Tepes a integrarse dentro del Imperio Elderblood. Victor controla el planeta a nivel planetario y de Árboles del Mundo (Amara y Roxanne quedan vinculadas a su cuerpo y a su alma). Aunque Vlad sigue administrando localmente a la población vampírica, Nightingale se convierte en uno de los pilares económicos y estratégicos del Imperio, junto a mundos como Samar y Yggdrasil, y en etapas avanzadas se vuelve multi-racial."
           },
           {
@@ -887,7 +959,7 @@
       },
       "🌳 Mitología y divinidades": {
         "spoilers": 5,
-        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/mitologia.webp",
+        "imgurl": "https://img.jabrascan.net/main/faq/mitologia.webp",
         "preguntas": [
           {
             "pregunta": "¿Qué son los Dragones de Sangre en Mis Tres Esposas son Hermosas Vampiros?",
@@ -902,7 +974,7 @@
             "respuesta": "Los panteones divinos son civilizaciones y organizaciones sobrenaturales integradas por dioses y entidades mitológicas vinculadas a diferentes tradiciones (griega, nórdica, shinto, egipcia, entre otras). Poseen sus propias jerarquías, territorios dimensionales, sistemas de poder y conflictos políticos. Sus relaciones y enfrentamientos amplían la historia más allá de las familias vampíricas hacia una escala divina."
           },
           {
-            "pregunta": "¿Qué son los Árboles del Mundo de Nightingale?",
+            "pregunta": "¿Qué son los Árboles del Mundo de Nightingale en Mis Tres Esposas son Hermosas Vampiros?",
             "respuesta": "Nightingale posee dos Árboles del Mundo gemelos: Amara (asociada a la positividad) y Roxanne (asociada a la negatividad). Estos árboles regulan el equilibrio energético del planeta y, tras vincularse con Victor (tanto con su cuerpo como con su alma), se integran en su dimensión interna y en el sustento del Imperio Elderblood."
           },
           {
@@ -913,7 +985,7 @@
       },
       "🌌 Cosmología y universo": {
         "spoilers": 5,
-        "imgurl": "https://img.jabrascan.net/Mis3EsposasSonHermosasVampiros/faq/universo.webp",
+        "imgurl": "https://img.jabrascan.net/main/faq/universo.webp",
         "preguntas": [
           {
             "pregunta": "¿Cómo está estructurado el universo de Mis Tres Esposas son Hermosas Vampiros?",
@@ -924,7 +996,7 @@
             "respuesta": "Los Sectores son las principales divisiones cosmológicas del universo. No se trata de un solo planeta ni de una galaxia, sino de una Realidad local mucho más amplia que puede albergar numerosas galaxias, sistemas solares, planetas, Árboles del Mundo, panteones, dimensiones y especies sobrenaturales. Están separados por barreras establecidas por los Primordiales para organizar el desarrollo de la Creación."
           },
           {
-            "pregunta": "¿Qué tipos o niveles de Sectores existen en la novela?",
+            "pregunta": "¿Qué tipos o niveles de Sectores existen en Mis Tres Esposas son Hermosas Vampiros?",
             "respuesta": "Existen diferentes etapas de Sectores según su nivel de desarrollo: Sectores Inhóspitos (primitivos), de Nivel Bajo (Lower Sectors), de Nivel Medio (Mid-Level Sectors) y de Nivel Alto o Superiores (Upper Sectors). Los Sectores inferiores y medios están protegidos por barreras para permitir que las civilizaciones jóvenes se desarrollen sin interferencia prematura de entidades más poderosas de los Sectores Superiores. Aparecen referencias a dominios como el Sector Inferior, el Sector Superior, el Sector de Victor y la Supergalaxia Elderblood."
           },
           {
@@ -932,7 +1004,7 @@
             "respuesta": "El Vacío Dimensional es el medio interminable que fluye a través de un Sector y permite separar y conectar las distintas dimensiones sobrenaturales. A través de él se accede a los territorios de los panteones, cielos, infiernos, reinos espirituales y otras dimensiones que forman parte de la misma Realidad local del Sector, pero que no existen en el espacio material ordinario."
           },
           {
-            "pregunta": "¿Cómo se relaciona el Imperio Elderblood con la estructura del universo?",
+            "pregunta": "¿Cómo se relaciona el Imperio Elderblood con la estructura del universo de Mis Tres Esposas son Hermosas Vampiros?",
             "respuesta": "Victor Elderblood termina controlando un Sector propio que evoluciona hasta consolidarse como una Supergalaxia. Integra mundos como Yggdrasil (antes Tierra), Nightingale y Samar, y avanza desde un Sector de Nivel Medio hacia los Sectores Superiores, donde el Imperio Elderblood opera a una escala galáctica y cósmica mucho mayor."
           }
         ]
