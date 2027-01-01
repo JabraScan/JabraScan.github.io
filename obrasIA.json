@@ -108,48 +108,224 @@
     ]
   },
   "MeCaseConLaDragonaQueMate": {
-    "faq": [
-      {
-        "pregunta": "¿Qué es Me casé con la dragona que maté y de qué trata?",
-        "respuesta": "Me casé con la dragona que maté (내가 죽인 드래곤과 결혼했다), conocida internacionalmente como I Married the Dragon I Killed o My Slain Dragon Bride, es una novela web coreana de fantasía, acción, regresión temporal y romance escrita por Bonsai Tree (분재나무). Publicada originalmente en Naver Series desde el 12 de noviembre de 2024, combina magia, dragones, conflictos familiares y segundas oportunidades, con una historia centrada en el arrepentimiento, las relaciones personales y la posibilidad de cambiar el destino."
+    "faqSecciones": {
+      "Información general": {
+        "spoilers": 1,
+        "imgurl": "https://img.jabrascan.net/MeCaseConLaDragonaQueMate/faq/informacion.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Qué es Me casé con la dragona que maté y de qué trata?",
+            "respuesta": "Me casé con la dragona que maté (내가 죽인 드래곤과 결혼했다), conocida internacionalmente como I Married the Dragon I Killed o My Slain Dragon Bride, es una novela web coreana de fantasía, acción, regresión temporal y romance escrita por Bonsai Tree (분재나무). Publicada originalmente en Naver Series el 12 de noviembre de 2024, combina magia, dragones, conflictos familiares y segundas oportunidades, con una historia centrada en el arrepentimiento y la posibilidad de cambiar el destino."
+          },
+          {
+            "pregunta": "¿Quién es el protagonista de Me casé con la dragona que maté?",
+            "respuesta": "El protagonista es Ferda Rosnova, tercer hijo de la familia Rosnova y un poderoso mago que recibe una segunda oportunidad para cambiar su destino. Destaca por su inteligencia, determinación y conocimientos mágicos, aunque su evolución personal está marcada por el aprendizaje de la empatía, la confianza y la importancia de las relaciones personales."
+          },
+          {
+            "pregunta": "¿Qué género es Me casé con la dragona que maté?",
+            "respuesta": "Me casé con la dragona que maté pertenece principalmente a los géneros de fantasía, acción, aventura, romance y regresión temporal. La novela combina magia, dragones, conflictos políticos y desarrollo de personajes. Destaca por presentar a un protagonista que intenta corregir los errores de su pasado y construir un futuro diferente."
+          },
+          {
+            "pregunta": "¿Me casé con la dragona que maté tiene romance?",
+            "respuesta": "Sí, el romance constituye uno de los elementos centrales de Me casé con la dragona que maté. La novela desarrolla una relación entre un mago humano y una poderosa dragona roja, combinando diferencias de personalidad, dificultades de comunicación, confianza y crecimiento emocional."
+          },
+          {
+            "pregunta": "¿La novela Me casé con la dragona que maté está terminada?",
+            "respuesta": "Sí, la novela web original de Me casé con la dragona que maté está finalizada en coreano. Escrita por Bonsai Tree (분재나무) y publicada en Naver Series, comenzó el 12 de noviembre de 2024 y concluyó el 17 de junio de 2026 con 405 capítulos. Su adaptación a manhwa mantiene un calendario de publicación independiente."
+          },
+          {
+            "pregunta": "¿Me casé con la dragona que maté tiene manhwa o webtoon?",
+            "respuesta": "Sí, Me casé con la dragona que maté cuenta con una adaptación oficial a manhwa en formato webtoon, estrenada en Corea del Sur en julio de 2026. Basada en la novela de Bonsai Tree, está adaptada por Manduthbul e ilustrada por Zeling (Jelling). Se publica oficialmente en Naver Webtoon y en inglés en WEBTOON bajo el título I Married the Dragon I Killed. El manhwa peude leerse en ManhwaCenter"
+          },
+          {
+            "pregunta": "¿Existe una traducción al español del manhwa Me casé con la dragona que maté?",
+            "respuesta": "Sí, la adaptación a manhwa de Me casé con la dragona que maté puede encontrarse traducida al español de forma no oficial en ManhwaCenter. La publicación oficial en inglés está disponible en WEBTOON bajo el título I Married the Dragon I Killed."
+          },
+          {
+            "pregunta": "¿Qué diferencia hay entre la novela y el manhwa de Me casé con la dragona que maté?",
+            "respuesta": "La novela web original de Bonsai Tree desarrolla la historia completa de Ferda Rosnova y Valdrova mediante una narración escrita. El manhwa adapta sus acontecimientos al formato de cómic digital a color, utilizando ilustraciones y recursos visuales para representar los personajes, la magia y los enfrentamientos. La novela está terminada, mientras que la adaptación sigue su propia publicación."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Quién es el protagonista de Me casé con la dragona que maté?",
-        "respuesta": "El protagonista es Ferda Rosnova, tercer hijo de la familia Rosnova y un poderoso mago que recibe una segunda oportunidad para cambiar su destino. Destaca por su inteligencia, determinación y conocimientos mágicos, aunque su evolución personal está marcada por el aprendizaje de la empatía, la confianza y la importancia de las relaciones personales."
+      "Personajes y relaciones": {
+        "spoilers": 3,
+        "imgurl": "https://img.jabrascan.net/MeCaseConLaDragonaQueMate/faq/personajes.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Quiénes son los personajes principales de Me casé con la dragona que maté?",
+            "respuesta": "Además del protagonista, destacan Valdrova, una legendaria dragona roja conocida por su enorme poder; Lourie Silverwind, una fiel sirvienta de Valdrova que desconfía inicialmente de Ferda; y varios integrantes de la familia Rosnova, cuyas decisiones influyen en el destino del protagonista. Sus relaciones y conflictos desempeñan un papel importante en el desarrollo de la historia."
+          },
+          {
+            "pregunta": "¿Quién es Valdrova en Me casé con la dragona que maté?",
+            "respuesta": "Valdrova es una poderosa dragona roja conocida como la Dragona de la Destrucción y considerada una de las criaturas más temidas de su mundo. Aunque posee una reputación aterradora, su verdadera personalidad es tímida y está marcada por experiencias dolorosas. Su relación con Ferda constituye uno de los elementos centrales de la novela y permite explorar temas como la confianza, la soledad y el arrepentimiento."
+          },
+          {
+            "pregunta": "¿Quién es Lourie Silverwind en Me casé con la dragona que maté?",
+            "respuesta": "Lourie Silverwind es una fiel sirvienta de Valdrova y una criatura de linaje dracónico. Destaca por su lealtad, su carácter protector y su desconfianza hacia los humanos que se acercan a su señora. Inicialmente cuestiona las intenciones de Ferda, convirtiéndose en una figura importante durante su adaptación a la vida junto a Valdrova."
+          },
+          {
+            "pregunta": "¿Qué relación existe entre Ferda Rosnova y Valdrova?",
+            "respuesta": "Ferda y Valdrova están unidos por un compromiso matrimonial que adquiere un significado diferente después de la regresión temporal del protagonista. Aunque inicialmente existen desconfianza y dificultades para comprenderse, su relación evoluciona mediante la convivencia, el conocimiento mutuo y el deseo de superar experiencias dolorosas."
+          },
+          {
+            "pregunta": "¿Qué apariencia humana tiene Valdrova en Me casé con la dragona que maté?",
+            "respuesta": "Valdrova, la legendaria dragona roja de Me casé con la dragona que maté, puede adoptar una apariencia humana caracterizada por su cabello rojo. Aunque posee un poder extraordinario y una reputación temible, evita habitualmente las relaciones sociales debido a su timidez y a las experiencias traumáticas de su pasado. El contraste entre su apariencia humana, su personalidad reservada y su naturaleza dracónica constituye uno de los aspectos más importantes de su caracterización."
+          },
+          {
+            "pregunta": "¿Por qué Valdrova también recibe el nombre de Eleanor en Me casé con la dragona que maté?",
+            "respuesta": "Eleanor es un nombre cariñoso que Ferda Rosnova utiliza para dirigirse a Valdrova durante el desarrollo de su relación. Surge del deseo de la dragona de tener una forma de tratamiento más cercana y personal. No sustituye su verdadero nombre, Valdrova, sino que representa un vínculo privado entre ambos personajes y refleja la evolución de su confianza y afecto."
+          },
+          {
+            "pregunta": "¿Qué importancia tiene la familia Rosnova en la historia de Ferda?",
+            "respuesta": "La familia Rosnova es una casa noble que desempeña un papel fundamental en el pasado de Ferda. Como tercer hijo, el protagonista sufre el desprecio y las decisiones de sus familiares, circunstancias que influyen profundamente en su personalidad. Su relación con la familia constituye uno de los principales conflictos de los primeros acontecimientos de la novela."
+          },
+          {
+            "pregunta": "¿Quién es Huren Rosnova en Me casé con la dragona que maté?",
+            "respuesta": "Huren Rosnova es uno de los hermanos mayores de Ferda y forma parte de la familia noble Rosnova. Su comportamiento hacia el protagonista refleja las tensiones familiares y el desprecio que Ferda experimentó durante su juventud. Su presencia ayuda a comprender el ambiente que marcó la primera vida del protagonista."
+          },
+          {
+            "pregunta": "¿Quién es Thessalos en Me casé con la dragona que maté?",
+            "respuesta": "Thessalos es un mago del cuarto círculo vinculado a los territorios orientales gobernados por Valdrova. Su encuentro con Ferda pone de manifiesto las diferencias entre el rango mágico reconocido de un personaje y sus verdaderas capacidades. También permite explorar las relaciones de autoridad y las tensiones entre los magos de la región."
+          },
+          {
+            "pregunta": "¿Quién es Erembalt Rosnova en Me casé con la dragona que maté?",
+            "respuesta": "Erembalt Rosnova es el padre de Ferda Rosnova y una figura importante dentro de la familia noble Rosnova. Su relación con Ferda está marcada por las expectativas familiares, el rechazo y las dificultades que experimenta el protagonista durante su juventud. La decisión de apartarlo de la familia influye profundamente en el resentimiento que desarrolla durante su primera vida y ayuda a comprender las motivaciones que posteriormente intenta superar."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Quiénes son los personajes principales de Me casé con la dragona que maté?",
-        "respuesta": "Además de Ferda Rosnova, destacan Valdrova, una legendaria dragona roja conocida por su enorme poder; Lourie Silverwind, una fiel sirvienta de Valdrova que desconfía inicialmente de Ferda; y varios integrantes de la familia Rosnova, cuyas decisiones influyen en el destino del protagonista. Sus relaciones y conflictos desempeñan un papel importante en el desarrollo de la historia."
+      "Regresión y segunda oportunidad": {
+        "spoilers": 3,
+        "imgurl": "https://img.jabrascan.net/MeCaseConLaDragonaQueMate/faq/regresion.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Por qué Ferda decide casarse con la dragona que mató?",
+            "respuesta": "Ferda decide aceptar su compromiso con Valdrova después de regresar al pasado y comprender que su antigua búsqueda de venganza solo le produjo sufrimiento. En su primera vida llegó a matar a la dragona, pero descubrir la profundidad de su desesperación cambió su perspectiva. Ahora busca conocerla, comprender sus sentimientos y evitar que ambos repitan sus antiguos errores."
+          },
+          {
+            "pregunta": "¿Cómo funciona la regresión temporal en Me casé con la dragona que maté?",
+            "respuesta": "La regresión temporal permite a Ferda regresar a una etapa anterior de su vida conservando los recuerdos y conocimientos de su existencia previa. Su segunda oportunidad comienza cuando vuelve al momento en que su familia le comunica el compromiso con Valdrova. Gracias a su experiencia como archimago, puede anticiparse a determinados acontecimientos y tomar decisiones diferentes para modificar el futuro."
+          },
+          {
+            "pregunta": "¿A qué edad regresa Ferda después de su primera vida?",
+            "respuesta": "Ferda Rosnova regresa a los 18 años, al momento en que su familia le comunica su compromiso con Valdrova. Aunque vuelve a una etapa anterior de su vida, conserva los recuerdos de su existencia como poderoso archimago y el conocimiento de los acontecimientos que lo llevaron a buscar venganza."
+          },
+          {
+            "pregunta": "¿Qué cambia Ferda después de regresar al pasado?",
+            "respuesta": "La principal diferencia es su decisión de aceptar el compromiso con Valdrova, que había rechazado en su primera vida. También intenta aprovechar sus conocimientos mágicos y su experiencia para evitar errores anteriores, modificar sus relaciones personales y construir una vida que no esté dominada por el odio."
+          },
+          {
+            "pregunta": "¿Qué importancia tiene el arrepentimiento en Me casé con la dragona que maté?",
+            "respuesta": "El arrepentimiento es uno de los temas centrales de la novela. Ferda descubre que alcanzar un poder extraordinario y consumar su venganza no le proporcionó la satisfacción que esperaba. Su regreso al pasado le permite cuestionar sus decisiones anteriores y buscar una vida basada en objetivos diferentes."
+          },
+          {
+            "pregunta": "¿Qué diferencias existen entre la primera y la segunda vida de Ferda Rosnova en Me casé con la dragona que maté?",
+            "respuesta": "Durante su primera vida, Ferda Rosnova abandona su familia, desarrolla un profundo resentimiento y dedica sus esfuerzos a alcanzar un poder mágico extraordinario mediante la venganza. Su trayectoria culmina cuando alcanza el noveno círculo y se enfrenta a Valdrova, pero descubre que sus logros no le proporcionan satisfacción. Después de regresar al pasado, conserva sus recuerdos y decide aceptar el compromiso matrimonial con la dragona roja. Esta segunda oportunidad transforma sus prioridades y le permite explorar relaciones personales, decisiones y acontecimientos que anteriormente había rechazado."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Quién es Valdrova en Me casé con la dragona que maté?",
-        "respuesta": "Valdrova es una poderosa dragona roja conocida como la Dragona de la Destrucción y considerada una de las criaturas más temidas de su mundo. Aunque posee una reputación aterradora, su verdadera personalidad es tímida y está marcada por experiencias dolorosas. Su relación con Ferda constituye uno de los elementos centrales de la novela y permite explorar temas como la confianza, la soledad y el arrepentimiento."
+      "Magia y sistema de poderes": {
+        "spoilers": 3,
+        "imgurl": "https://img.jabrascan.net/MeCaseConLaDragonaQueMate/faq/magia.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Qué es el noveno círculo de magia en Me casé con la dragona que maté?",
+            "respuesta": "El noveno círculo representa uno de los niveles más elevados del sistema mágico de Me casé con la dragona que maté. Alcanzarlo significa dominar capacidades extraordinarias, cercanas a las de un semidiós. Este rango constituye una referencia fundamental para comprender la escala de poder de los magos y los desafíos sobrenaturales de la novela."
+          },
+          {
+            "pregunta": "¿Cómo funciona el sistema de círculos mágicos en Me casé con la dragona que maté?",
+            "respuesta": "El sistema mágico utiliza círculos para representar distintos niveles de dominio y capacidad. Los magos desarrollan sus habilidades mediante el control del maná y el perfeccionamiento de sus técnicas. Los círculos superiores permiten utilizar magia más avanzada, mientras que la experiencia y los conocimientos también influyen en la eficacia de los hechizos."
+          },
+          {
+            "pregunta": "¿Qué poderes conserva Ferda después de regresar al pasado?",
+            "respuesta": "Tras regresar al pasado, Ferda conserva sus recuerdos, su experiencia y los conocimientos adquiridos como archimago del noveno círculo. Sin embargo, debe volver a desarrollar su capacidad mágica. Su ventaja inicial consiste principalmente en comprender técnicas y principios que otros magos tardarían años en aprender."
+          },
+          {
+            "pregunta": "¿Qué diferencia existe entre la magia roja y la magia azul?",
+            "respuesta": "En Me casé con la dragona que maté aparecen diferentes formas de utilizar la magia, entre ellas la magia roja y la magia azul. La primera está relacionada con emociones intensas, mientras que la segunda se vincula con estados de calma y control. Esta distinción ayuda a comprender la relación entre las emociones de un mago y su forma de desarrollar el poder."
+          },
+          {
+            "pregunta": "¿Por qué Ferda destaca frente a otros magos?",
+            "respuesta": "Ferda posee la experiencia acumulada durante una vida dedicada al estudio y perfeccionamiento de la magia. Aunque después de regresar al pasado debe reconstruir parte de sus capacidades, conserva conocimientos extraordinarios que le permiten comprender hechizos, detectar debilidades y desarrollar soluciones que sorprenden a otros practicantes."
+          },
+          {
+            "pregunta": "¿Qué importancia tiene el maná en el sistema mágico de Me casé con la dragona que maté?",
+            "respuesta": "El maná es la energía fundamental utilizada por los magos de Me casé con la dragona que maté para desarrollar y ejecutar sus hechizos. Su control está relacionado con la formación de círculos mágicos y con el progreso hacia niveles superiores de dominio. Los conocimientos, la experiencia y la capacidad para manipular esta energía influyen en la eficacia de la magia. Ferda Rosnova destaca por conservar conocimientos extraordinarios sobre estos principios después de regresar al pasado, aunque necesita reconstruir sus capacidades mágicas."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Por qué Ferda decide casarse con la dragona que mató?",
-        "respuesta": "Ferda decide aceptar su compromiso con Valdrova después de regresar al pasado y comprender que su antigua búsqueda de venganza solo le produjo sufrimiento. En su primera vida llegó a matar a la dragona, pero descubrir la profundidad de su desesperación cambió su perspectiva. Ahora busca conocerla, comprender sus sentimientos y evitar que ambos repitan sus antiguos errores."
+      "Dragones y mundo fantástico": {
+        "spoilers": 4,
+        "imgurl": "https://img.jabrascan.net/MeCaseConLaDragonaQueMate/faq/dragones.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Qué importancia tienen los dragones en Me casé con la dragona que maté?",
+            "respuesta": "Los dragones son criaturas extraordinariamente poderosas que ocupan una posición superior dentro del mundo fantástico de la novela. Su existencia influye en los conflictos políticos, las relaciones entre territorios y el equilibrio de poder. Valdrova es una de las figuras dracónicas más importantes de la historia."
+          },
+          {
+            "pregunta": "¿Qué significa que Valdrova sea una dragona roja?",
+            "respuesta": "Valdrova pertenece a la categoría de los dragones rojos, criaturas asociadas con un enorme poder destructivo. Su naturaleza dracónica y su reputación provocan temor entre los humanos, aunque su personalidad y sus motivaciones son mucho más complejas de lo que su título sugiere."
+          },
+          {
+            "pregunta": "¿Qué son los dragonspawn en Me casé con la dragona que maté?",
+            "respuesta": "Los dragonspawn son seres vinculados al linaje y al poder de los dragones. Aunque poseen capacidades superiores a las de muchos humanos, no alcanzan necesariamente la fuerza de un dragón verdadero. Lourie Silverwind pertenece a esta categoría y mantiene una estrecha relación de lealtad con Valdrova."
+          },
+          {
+            "pregunta": "¿Qué papel desempeñan los territorios orientales de Valdrova?",
+            "respuesta": "Los territorios orientales gobernados por Valdrova constituyen uno de los escenarios importantes de la novela. Allí se desarrollan conflictos relacionados con la autoridad de los nobles, la defensa frente a monstruos y la administración de una región marcada por la presencia de una poderosa dragona."
+          },
+          {
+            "pregunta": "¿Quién es Godwin en Me casé con la dragona que maté?",
+            "respuesta": "Godwin es un poderoso dragón negro relacionado con antiguos conflictos entre dragones y otras criaturas sobrenaturales. Su historia está vinculada a acontecimientos que marcaron profundamente el pasado de Valdrova y ayuda a comprender algunos de los grandes conflictos del mundo fantástico."
+          },
+          {
+            "pregunta": "¿Quién es Blancaros en Me casé con la dragona que maté?",
+            "respuesta": "Blancaros es un dragón blanco vinculado a las relaciones políticas entre los distintos territorios del continente. Desempeña una función importante en las reuniones y negociaciones de los gobernantes, utilizando su autoridad para contribuir a la resolución de disputas."
+          },
+          {
+            "pregunta": "¿Qué es el Gran Consejo de gobernantes en Me casé con la dragona que maté?",
+            "respuesta": "El Gran Consejo es una institución de reunión y negociación política en Me casé con la dragona que maté, donde representantes y gobernantes de diferentes territorios pueden abordar disputas y conflictos. El dragón blanco Blancaros desempeña un papel importante como figura de autoridad y mediador, utilizando su prestigio y poder para mantener el orden durante las reuniones. Esta institución permite comprender mejor las relaciones políticas entre los distintos territorios del continente."
+          },
+          {
+            "pregunta": "¿Cuántos dragones existen en el mundo de Me casé con la dragona que maté?",
+            "respuesta": "En el mundo de Me casé con la dragona que maté existen doce dragones principales, criaturas inmortales dotadas de un poder extraordinario. Aunque presentan diferencias de fuerza y autoridad, ocupan una posición muy superior a la mayoría de las demás especies. Entre ellos destacan Valdrova, la dragona roja; Godwin, el dragón negro; Blancaros, el dragón blanco; y Silverwind, el dragón plateado. Sus relaciones y antiguos enfrentamientos tienen una influencia fundamental en la historia del mundo fantástico."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Cómo funciona la regresión temporal en Me casé con la dragona que maté?",
-        "respuesta": "La regresión temporal permite a Ferda regresar a una etapa anterior de su vida conservando los recuerdos y conocimientos de su existencia previa. Su segunda oportunidad comienza cuando vuelve al momento en que su familia le comunica el compromiso con Valdrova. Gracias a su experiencia como archimago, puede anticiparse a determinados acontecimientos y tomar decisiones diferentes para modificar el futuro."
-      },
-      {
-        "pregunta": "¿Qué es el noveno círculo de magia en Me casé con la dragona que maté?",
-        "respuesta": "El noveno círculo representa uno de los niveles más elevados del sistema mágico de Me casé con la dragona que maté. Alcanzarlo significa dominar capacidades extraordinarias, cercanas a las de un semidiós. Este rango constituye una referencia fundamental para comprender la escala de poder de los magos y los desafíos sobrenaturales de la novela."
-      },
-      {
-        "pregunta": "¿Qué género es Me casé con la dragona que maté?",
-        "respuesta": "Me casé con la dragona que maté pertenece principalmente a los géneros de fantasía, acción, aventura, romance y regresión temporal. La novela combina magia, dragones, conflictos políticos, segundas oportunidades y desarrollo de personajes. Destaca especialmente por la evolución de la relación entre Ferda y Valdrova y por presentar a un protagonista que intenta corregir los errores de su pasado."
-      },
-      {
-        "pregunta": "¿La novela Me casé con la dragona que maté está terminada?",
-        "respuesta": "Sí, la novela web original de Me casé con la dragona que maté está finalizada en coreano. Escrita por Bonsai Tree (분재나무) y serializada en Naver Series, comenzó el 12 de noviembre de 2024 y concluyó el 17 de junio de 2026 con un total de 405 capítulos. La adaptación a manhwa mantiene su propio calendario de publicación y no debe confundirse con el estado de la novela original."
-      },
-      {
-        "pregunta": "¿Me casé con la dragona que maté tiene manhwa o webtoon en español?",
-        "respuesta": "Sí, Me casé con la dragona que maté cuenta con una adaptación oficial a manhwa en formato webtoon, estrenada en Corea del Sur en julio de 2026. Basada en la novela de Bonsai Tree, está adaptada por Manduthbul e ilustrada por Zeling (Jelling). Se publica oficialmente en Naver Webtoon y en inglés en WEBTOON bajo el título I Married the Dragon I Killed. También puede encontrarse traducida al español de forma no oficial en ManhwaCenter."
+      "Revelaciones y acontecimientos avanzados": {
+        "spoilers": 5,
+        "imgurl": "https://img.jabrascan.net/MeCaseConLaDragonaQueMate/faq/revelaciones.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Cuál es el verdadero significado del título de Rey de los Dragones?",
+            "respuesta": "En la novela, el título de Rey de los Dragones no representa simplemente la autoridad política sobre los demás dragones. Está relacionado con una función extraordinaria dentro del ciclo de existencia de estas criaturas, especialmente durante acontecimientos conocidos como el Crepúsculo y la Noche de los Dragones."
+          },
+          {
+            "pregunta": "¿Por qué Valdrova teme su propio poder?",
+            "respuesta": "Valdrova posee una fuerza destructiva que ha provocado acontecimientos dolorosos en su pasado. Su temor no procede únicamente del rechazo de los humanos, sino también de las consecuencias que puede tener perder el control. Esta situación influye en su aislamiento y en las dificultades que experimenta para relacionarse con otras personas."
+          },
+          {
+            "pregunta": "¿Qué relación existe entre Godwin y el pasado de Valdrova?",
+            "respuesta": "Godwin es un dragón negro relacionado con una antigua guerra que afectó profundamente al mundo de los dragones. Su enfrentamiento con Valdrova y las consecuencias de aquellos acontecimientos contribuyeron a transformar el destino de la dragona roja y a explicar parte de los conflictos que arrastra durante la historia."
+          },
+          {
+            "pregunta": "¿Qué importancia tiene Silverwind en la historia de Valdrova?",
+            "respuesta": "Silverwind es un dragón plateado relacionado con antiguos acontecimientos del mundo dracónico. Su historia está vinculada al pasado de Valdrova y al origen de Lourie Silverwind, cuya naturaleza y lealtad adquieren un significado más profundo cuando se conocen los conflictos anteriores."
+          },
+          {
+            "pregunta": "¿Por qué el corazón de Valdrova es importante para Ferda?",
+            "respuesta": "Durante su primera vida, Ferda obtiene el corazón de Valdrova como parte de su búsqueda de un poder mágico extraordinario. Sin embargo, este acontecimiento también le permite conocer la profunda desesperación de la dragona. Esa revelación transforma su percepción de la venganza y constituye uno de los motivos fundamentales de su decisión de cambiar el pasado."
+          },
+          {
+            "pregunta": "¿Qué fue la Guerra entre Dragones y Demonios en Me casé con la dragona que maté?",
+            "respuesta": "La Guerra entre Dragones y Demonios fue un antiguo conflicto de gran importancia en el mundo de Me casé con la dragona que maté, relacionado con Godwin, el dragón negro, y las fuerzas sobrenaturales vinculadas a él. La guerra provocó enfrentamientos entre poderosas criaturas y tuvo consecuencias duraderas para los dragones supervivientes. Valdrova desempeñó un papel decisivo en el conflicto, cuyos acontecimientos ayudan a explicar parte de su sufrimiento, su aislamiento y las tensiones existentes entre los dragones."
+          },
+          {
+            "pregunta": "¿Qué son el Crepúsculo y la Noche de los Dragones en Me casé con la dragona que maté?",
+            "respuesta": "El Crepúsculo y la Noche de los Dragones son acontecimientos relacionados con el ciclo de existencia de los dragones en Me casé con la dragona que maté. Durante este proceso, el Rey de los Dragones debe cumplir una función extraordinaria vinculada al destino de los demás dragones y a la recuperación de sus esencias. Esta responsabilidad revela que el título de Rey de los Dragones no representa simplemente una posición de gobierno, sino una obligación relacionada con la continuidad y el destino de la especie."
+          }
+        ]
       }
-    ]
+    }
   },
   "ReencarneEnMangaDesconocido": {
     "faq": [
@@ -1332,20 +1508,154 @@
     ]
   },
   "CDMNQTMHC": {
-    "faq": [
-      {
-        "pregunta": "¿Qué es ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
-        "respuesta": "¡Cállate, dragón malvado! No quiero tener más hijos contigo. es una novela web china de fantasía, comedia, romance y vida familiar escrita por 奶昔尾尾酱. Tras ser derrotado y capturado por la Emperatriz Dragón Plateado, el cazador de dragones Leon provoca inesperadamente su embarazo antes de su supuesta ejecución. Dos años después despierta y descubre que se ha convertido en padre de unas pequeñas niñas dragón."
+    "faqSecciones": {
+      "Información general": {
+        "spoilers": 1,
+        "imgurl": "https://img.jabrascan.net/CDMNQTMHC/faq/general.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Qué es ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "¡Cállate, dragón malvado! No quiero tener más hijos contigo. es una novela web china de fantasía, comedia y vida familiar escrita por 奶昔尾尾酱 (Naixi Weiwei Jiang), serializada en SFACG (菠萝包轻小说) con un enfoque de «primero el hijo, luego la relación» y crianza."
+          },
+          {
+            "pregunta": "¿Cuál es el título original de ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "El título original de ¡Cállate, dragón malvado! No quiero tener más hijos contigo. es 闭嘴恶龙我不想再跟你带孩子了. En inglés suele citarse como Shut Up, Evil Dragon! I Don't Want to Raise a Child with You Anymore y, en variantes comunitarias, Shut Up, Malevolent Dragon! I Don't Want to Have Any More Children with You."
+          },
+          {
+            "pregunta": "¿Quién escribió ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "La autora de ¡Cállate, dragón malvado! No quiero tener más hijos contigo. es 奶昔尾尾酱 (transliterada en wikis comunitarias como Nai Xi Wei Wei Jiang), responsable de la publicación original en SFACG."
+          },
+          {
+            "pregunta": "¿Qué géneros combina ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "¡Cállate, dragón malvado! No quiero tener más hijos contigo. mezcla fantasía mágica, humor cotidiano, dinámicas de rivales a pareja y crianza, apoyándose en el contraste entre el deber de caza y el día a día familiar."
+          },
+          {
+            "pregunta": "¿¡Cállate, dragón malvado! No quiero tener más hijos contigo. tiene romance o harén?",
+            "respuesta": "El foco romántico de ¡Cállate, dragón malvado! No quiero tener más hijos contigo. gira en torno a la pareja principal —Leon y la Emperatriz Dragón Plateado— y a la evolución de su vínculo familiar, más que a un esquema de harén cerrado."
+          },
+          {
+            "pregunta": "¿La novela ¡Cállate, dragón malvado! No quiero tener más hijos contigo. está terminada y dónde se publica?",
+            "respuesta": "No está terminada: en SFACG (菠萝包轻小说) figura en curso (连载中), con 3.877.259 caracteres y actividad registrada a finales de diciembre de 2026."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Quién es el protagonista de ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
-        "respuesta": "El protagonista es Leon Casmode, un poderoso cazador de dragones que, tras ser derrotado y capturado por Rossweisse, la Emperatriz Dragón Plateado, termina convirtiéndose en el padre de sus hijas. Al despertar dos años después, debe afrontar su nueva vida familiar junto a quien anteriormente era su enemiga."
+      "Personajes principales": {
+        "spoilers": 2,
+        "imgurl": "https://img.jabrascan.net/CDMNQTMHC/faq/personajes.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Quién es el protagonista de ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "El protagonista de ¡Cállate, dragón malvado! No quiero tener más hijos contigo. es Leon (Leon Casmode), un cazador de dragones humano cuya vida pasa de la confrontación bélica a asumir responsabilidades paternas junto a su antigua enemiga."
+          },
+          {
+            "pregunta": "¿Quién es Rossweisse en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Rossweisse es la Emperatriz Dragón Plateado (银龙女王洛丝薇瑟) de ¡Cállate, dragón malvado! No quiero tener más hijos contigo., figura de autoridad dracónica cuya relación con Leon mezcla orgullo, represalias y apego familiar; el sufijo «K. Melkve» de borradores previos no consta verificado en las fuentes consultadas."
+          },
+          {
+            "pregunta": "¿Quién es Tiger en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Tiger es un personaje ligado al pasado de Leon en ¡Cállate, dragón malvado! No quiero tener más hijos contigo., catalogado en el wiki de la obra como figura relevante de su entorno previo a la convivencia con la emperatriz."
+          },
+          {
+            "pregunta": "¿Quién es Charlotte Poseidon en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Charlotte Poseidon figura en el repertorio de personajes de ¡Cállate, dragón malvado! No quiero tener más hijos contigo. vinculada al círculo anterior de Leon y a la órbita de Tiger."
+          },
+          {
+            "pregunta": "¿Quién es Isa en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Isa aparece en el entorno de personajes de ¡Cállate, dragón malvado! No quiero tener más hijos contigo. relacionada con el círculo de Rossweisse y la vida familiar de la obra."
+          }
+        ]
       },
-      {
-        "pregunta": "¿Quiénes son los personajes principales de ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
-        "respuesta": "El protagonista es Leon Casmode (héroe humano y cazador de dragones). Los personajes principales incluyen a Rossweisse K. Melkve (Emperatriz Dragón Plateado, antigua enemiga y esposa de Leon), Noah (hija mayor de Leon y Rossweisse), Muen (hermana gemela menor de Noah), Aurora (otra de las hijas de la pareja) y Muse (otra de sus hijas). La historia gira principalmente en torno a la convivencia de Leon, Rossweisse y sus hijas, combinando conflictos entre humanos y dragones con situaciones familiares."
+      "Familia y relaciones": {
+        "spoilers": 3,
+        "imgurl": "https://img.jabrascan.net/CDMNQTMHC/faq/familia.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Cómo evoluciona el matrimonio entre Leon y Rossweisse en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "En ¡Cállate, dragón malvado! No quiero tener más hijos contigo., la relación entre Leon y Rossweisse pasa de la hostilidad y los ajustes de cuentas a una convivencia donde las decisiones sobre la prole redefinen la confianza mutua."
+          },
+          {
+            "pregunta": "¿Quién es Noah en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Noah es una de las hijas de Leon y Rossweisse en ¡Cállate, dragón malvado! No quiero tener más hijos contigo., presente en el núcleo familiar junto a su hermana gemela y con peso en la dinámica doméstica."
+          },
+          {
+            "pregunta": "¿Quién es Muen en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Muen es una de las hijas de Leon y Rossweisse en ¡Cállate, dragón malvado! No quiero tener más hijos contigo. (hermana gemela de Noah en el reparto familiar); los detalles de su afinidad elemental no quedaron confirmados en las fuentes recuperadas."
+          },
+          {
+            "pregunta": "¿Quién es Aurora en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Aurora figura entre las hijas vinculadas a la familia de Leon y Rossweisse en ¡Cállate, dragón malvado! No quiero tener más hijos contigo., ampliando el reparto infantil a medida que avanza la serie."
+          },
+          {
+            "pregunta": "¿Quién es Muse en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Muse aparece en el entorno de las hijas de Leon y Rossweisse en ¡Cállate, dragón malvado! No quiero tener más hijos contigo., sumándose a las situaciones de crianza y convivencia de la obra."
+          },
+          {
+            "pregunta": "¿Por qué es recurrente el tema de no tener más hijos en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "El motivo que da título a ¡Cállate, dragón malvado! No quiero tener más hijos contigo. nace del choque entre la cautela de Leon ante nuevas cargas y la iniciativa de Rossweisse, sosteniendo el humor matrimonial."
+          }
+        ]
+      },
+      "Cazadores de dragones y poderes": {
+        "spoilers": 3,
+        "imgurl": "https://img.jabrascan.net/CDMNQTMHC/faq/cazadores.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Qué habilidades tiene Leon en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Leon combina oficio de combate, lectura táctica y experiencia como cazador de dragones en ¡Cállate, dragón malvado! No quiero tener más hijos contigo., aunque su margen de maniobra se ve condicionado por el contexto posterior a su captura."
+          },
+          {
+            "pregunta": "¿Qué poderes tiene Rossweisse en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Como Emperatriz Dragón Plateado en ¡Cállate, dragón malvado! No quiero tener más hijos contigo., Rossweisse reúne naturaleza de dragona plateada, fuerza y resistencia superiores, capacidades mágicas, transformación dracónica y autoridad sobre otros dragones."
+          },
+          {
+            "pregunta": "¿Hay combates serios en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Sí: además del humor doméstico, ¡Cállate, dragón malvado! No quiero tener más hijos contigo. incorpora enfrentamientos mágicos, conflictos de facciones y amenazas que rompen la rutina familiar."
+          }
+        ]
+      },
+      "Dragones y mundo sobrenatural": {
+        "spoilers": 3,
+        "imgurl": "https://img.jabrascan.net/CDMNQTMHC/faq/dragones.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Cómo se plantea la relación entre humanos y dragones en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "En ¡Cállate, dragón malvado! No quiero tener más hijos contigo., el mundo parte de la coexistencia conflictiva entre humanos y dragones —con magia, criaturas y linajes—, tensada por los lazos que cruzan ambos bandos."
+          },
+          {
+            "pregunta": "¿Qué implica la descendencia mixta en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Las hijas de Leon y Rossweisse encarnan el cruce entre linaje humano y dracónico en ¡Cállate, dragón malvado! No quiero tener más hijos contigo., lo que añade complejidad a su educación, rasgos físicos y encaje familiar."
+          }
+        ]
+      },
+      "Convivencia y situaciones familiares": {
+        "spoilers": 3,
+        "imgurl": "https://img.jabrascan.net/CDMNQTMHC/faq/convivencia.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Por qué abundan los malentendidos en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Porque el orgullo, la desconfianza y la inercia de antiguos rivales hacen que Leon y Rossweisse conviertan en reproches o huidas lo que en el fondo es apego o desgaste."
+          },
+          {
+            "pregunta": "¿Qué función cumple la vida cotidiana en ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Actúa como contrapeso narrativo frente a los conflictos de mayor escala, midiendo el crecimiento real de ambos en tareas y límites diarios."
+          }
+        ]
+      },
+      "Novela y manhua": {
+        "spoilers": 1,
+        "imgurl": "https://img.jabrascan.net/main/faq/manhua.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Tiene adaptación a manhua ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "Sí, cuenta con adaptación a manhua, publicada en 菠萝包漫画 (Boluobao Manhua) con periodicidad semanal (viernes) y distribuida internacionalmente en inglés a través de su portal oficial LoLoBun. El equipo técnico incluye guion de 西米 (Ximi), arte de 漫诗居士 (Manshi Jushi), entintado de 茅山大李子 (Maoshan Dalizi) y 以安 (Yi'an), color de Cocoon y postproducción de 新心星 (Xinxinxing). Puede leerse de forma no oficial en ManhwaCenter."
+          },
+          {
+            "pregunta": "¿Qué diferencia hay entre la novela y el manhua de ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
+            "respuesta": "La novela en SFACG desarrolla con mayor amplitud el contexto y los matices internos de los personajes, mientras que el cómic condensa el ritmo y apoya el gag visual."
+          }
+        ]
       }
-    ]
+    }
   },
   "CultivationOnline": {
     "faq": [
