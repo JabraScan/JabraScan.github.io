@@ -132,18 +132,6 @@
           {
             "pregunta": "¿La novela Me casé con la dragona que maté está terminada?",
             "respuesta": "Sí, la novela web original de Me casé con la dragona que maté está finalizada en coreano. Escrita por Bonsai Tree (분재나무) y publicada en Naver Series, comenzó el 12 de noviembre de 2024 y concluyó el 17 de junio de 2026 con 405 capítulos. Su adaptación a manhwa mantiene un calendario de publicación independiente."
-          },
-          {
-            "pregunta": "¿Me casé con la dragona que maté tiene manhwa o webtoon?",
-            "respuesta": "Sí, Me casé con la dragona que maté cuenta con una adaptación oficial a manhwa en formato webtoon, estrenada en Corea del Sur en julio de 2026. Basada en la novela de Bonsai Tree, está adaptada por Manduthbul e ilustrada por Zeling (Jelling). Se publica oficialmente en Naver Webtoon y en inglés en WEBTOON bajo el título I Married the Dragon I Killed. El manhwa peude leerse en ManhwaCenter"
-          },
-          {
-            "pregunta": "¿Existe una traducción al español del manhwa Me casé con la dragona que maté?",
-            "respuesta": "Sí, la adaptación a manhwa de Me casé con la dragona que maté puede encontrarse traducida al español de forma no oficial en ManhwaCenter. La publicación oficial en inglés está disponible en WEBTOON bajo el título I Married the Dragon I Killed."
-          },
-          {
-            "pregunta": "¿Qué diferencia hay entre la novela y el manhwa de Me casé con la dragona que maté?",
-            "respuesta": "La novela web original de Bonsai Tree desarrolla la historia completa de Ferda Rosnova y Valdrova mediante una narración escrita. El manhwa adapta sus acontecimientos al formato de cómic digital a color, utilizando ilustraciones y recursos visuales para representar los personajes, la magia y los enfrentamientos. La novela está terminada, mientras que la adaptación sigue su propia publicación."
           }
         ]
       },
@@ -322,6 +310,24 @@
           {
             "pregunta": "¿Qué son el Crepúsculo y la Noche de los Dragones en Me casé con la dragona que maté?",
             "respuesta": "El Crepúsculo y la Noche de los Dragones son acontecimientos relacionados con el ciclo de existencia de los dragones en Me casé con la dragona que maté. Durante este proceso, el Rey de los Dragones debe cumplir una función extraordinaria vinculada al destino de los demás dragones y a la recuperación de sus esencias. Esta responsabilidad revela que el título de Rey de los Dragones no representa simplemente una posición de gobierno, sino una obligación relacionada con la continuidad y el destino de la especie."
+          }
+        ]
+      },
+      "Novela y manhua": {        
+        "spoilers": 1,
+        "imgurl": "https://img.jabrascan.net/MeCaseConLaDragonaQueMate/faq/manhwa.webp",
+        "preguntas": [
+          {
+            "pregunta": "¿Me casé con la dragona que maté tiene manhwa o webtoon?",
+            "respuesta": "Sí, Me casé con la dragona que maté cuenta con una adaptación oficial a manhwa en formato webtoon, estrenada en Corea del Sur en julio de 2026. Basada en la novela de Bonsai Tree, está adaptada por Manduthbul e ilustrada por Zeling (Jelling). Se publica oficialmente en Naver Webtoon y en inglés en WEBTOON bajo el título I Married the Dragon I Killed. El manhwa peude leerse en ManhwaCenter"
+          },
+          {
+            "pregunta": "¿Existe una traducción al español del manhwa Me casé con la dragona que maté?",
+            "respuesta": "Sí, la adaptación a manhwa de Me casé con la dragona que maté puede encontrarse traducida al español de forma no oficial en ManhwaCenter. La publicación oficial en inglés está disponible en WEBTOON bajo el título I Married the Dragon I Killed."
+          },
+          {
+            "pregunta": "¿Qué diferencia hay entre la novela y el manhwa de Me casé con la dragona que maté?",
+            "respuesta": "La novela web original de Bonsai Tree desarrolla la historia completa de Ferda Rosnova y Valdrova mediante una narración escrita. El manhwa adapta sus acontecimientos al formato de cómic digital a color, utilizando ilustraciones y recursos visuales para representar los personajes, la magia y los enfrentamientos. La novela está terminada, mientras que la adaptación sigue su propia publicación."
           }
         ]
       }
@@ -1643,7 +1649,7 @@
         "preguntas": [
           {
             "pregunta": "¿Tiene adaptación a manhua ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
-            "respuesta": "Sí, cuenta con adaptación a manhua, publicada en 菠萝包漫画 (Boluobao Manhua) con periodicidad semanal (viernes) y distribuida internacionalmente en inglés a través de su portal oficial LoLoBun. El equipo técnico incluye guion de 西米 (Ximi), arte de 漫诗居士 (Manshi Jushi), entintado de 茅山大李子 (Maoshan Dalizi) y 以安 (Yi'an), color de Cocoon y postproducción de 新心星 (Xinxinxing). Puede leerse de forma no oficial en ManhwaCenter."
+            "respuesta": "Sí, cuenta con adaptación a manhua, publicada en 菠萝包漫画 (Boluobao Manhua) con periodicidad semanal (viernes) y distribuida internacionalmente en inglés a través de su portal oficial LoLoBun. El equipo técnico incluye guion de 西米 (Ximi), arte de 漫诗居士 (Manshi Jushi), entintado de 茅山大李子 (Maoshan Dalizi) y 以安 (Yi'an), color de Cocoon y postproducción de 新心星 (Xinxinxing). Puede leerse en español, de forma no oficial, en ManhwaCenter."
           },
           {
             "pregunta": "¿Qué diferencia hay entre la novela y el manhua de ¡Cállate, dragón malvado! No quiero tener más hijos contigo.?",
